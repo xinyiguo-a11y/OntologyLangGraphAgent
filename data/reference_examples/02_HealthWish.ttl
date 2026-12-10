@@ -1,0 +1,57 @@
+@prefix cw: <http://www.ontologydesignpatterns.org/ont/cyberwishing/cw.owl#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+cw:Case_HealthWish a cw:CyberRitualCase,
+        owl:NamedIndividual ;
+    rdfs:label "Medicine Buddha Health Wish Case"@en ;
+    cw:circulatesOn cw:Xiaohongshu ;
+    cw:employsSignifier cw:BlueBuddhaImg ;
+    cw:hasPerformativeAction cw:Posting_HealthWish ;
+    cw:resolvesIntoAffect cw:HealthRecovery ;
+    cw:transformedVia cw:RestoreOriginal ;
+    cw:triggeredBy cw:HealthProblem ;
+    rdfs:comment "A cyber-wishing case in which a user posts or engages with a Medicine Buddha image in response to health-related anxiety."@en .
+
+cw:BlueBuddhaImg a cw:ImageSignifier,
+        owl:NamedIndividual ;
+    rdfs:label "Blue Buddha Image"@en ;
+    cw:remediates cw:MedicineBuddha ;
+    rdfs:comment "A digital image of Medicine Buddha used as the central signifier in a health-oriented cyber-wishing case."@en .
+
+cw:HealthProblem a cw:ExistentialPressure,
+        owl:NamedIndividual ;
+    rdfs:label "Health Problem"@en ;
+    rdfs:comment "An existential pressure involving illness, bodily vulnerability, or concern for personal or family health."@en .
+
+cw:HealthRecovery a cw:AffectiveOutcome,
+        owl:NamedIndividual ;
+    rdfs:label "Hope for Health Recovery"@en ;
+    rdfs:comment "An affective outcome representing the hoped-for recovery or protection of health after engaging in a cyber-wishing practice."@en .
+
+cw:HealthWishPoster a cw:Subject,
+        owl:NamedIndividual ;
+    rdfs:label "Health-Wishing User"@en ;
+    rdfs:comment "A subject who performs a health-oriented cyber-wishing action by engaging with a Medicine Buddha image."@en .
+
+cw:MedicineBuddha a cw:TraditionalArchetype,
+        owl:NamedIndividual ;
+    rdfs:label "Medicine Buddha"@en ;
+    rdfs:comment "A traditional Buddhist healing figure remediated into digital images for health-oriented cyber-wishing practices."@en .
+
+cw:Posting_HealthWish a cw:PostingAction,
+        owl:NamedIndividual ;
+    rdfs:label "Posting Health Wish"@en ;
+    cw:performedBy cw:HealthWishPoster ;
+    rdfs:comment "The performative action of posting or sharing a Medicine Buddha image to express a wish for health recovery or protection."@en .
+
+cw:RestoreOriginal a cw:DigitalTransposition,
+        owl:NamedIndividual ;
+    rdfs:label "Restoring Original Sacred Form"@en ;
+    rdfs:comment "A fidelity remediation strategy that preserves or restores the traditional sacred form of a religious archetype in digital circulation."@en .
+
+cw:Xiaohongshu a cw:Platform,
+        owl:NamedIndividual ;
+    rdfs:label "Xiaohongshu Platform"@en ;
+    rdfs:comment "A Chinese social media and lifestyle-sharing platform where several cyber-wishing cases circulate."@en .
+

@@ -1,0 +1,69 @@
+@prefix cw: <http://www.ontologydesignpatterns.org/ont/cyberwishing/cw.owl#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+cw:Case_WeiboCaishenBlessing a cw:CyberRitualCase,
+        owl:NamedIndividual ;
+    rdfs:label "Weibo Caishen Blessing Case"@en ;
+    cw:circulatesOn cw:Weibo ;
+    cw:employsSignifier cw:CaishenProsperityImg ;
+    cw:hasPerformativeAction cw:Posting_CaishenBlessing ;
+    cw:resolvesIntoAffect cw:BusinessProsperity ;
+    cw:transformedVia cw:SacredAmplification_Caishen ;
+    cw:triggeredBy cw:CareerWealth .
+
+cw:BusinessProsperity a cw:AffectiveOutcome,
+        owl:NamedIndividual ;
+    rdfs:label "Business Prosperity"@en .
+
+cw:Caishen a cw:TraditionalArchetype,
+        owl:NamedIndividual ;
+    rdfs:label "Caishen"@en .
+
+cw:CaishenBlessingPoster a cw:Subject,
+        owl:NamedIndividual ;
+    rdfs:label "Caishen Blessing Poster"@en .
+
+cw:CaishenProsperityImg a cw:ImageSignifier,
+        owl:NamedIndividual ;
+    rdfs:label "Caishen Prosperity Img"@en ;
+    cw:containsSymbol cw:GoldCoins,
+        cw:GoldenHalo,
+        cw:Mantra_CaishenArrival,
+        cw:Yuanbao ;
+    cw:remediates cw:Caishen .
+
+cw:CareerWealth a cw:MundanePressure,
+        owl:NamedIndividual ;
+    rdfs:label "Career and Wealth Pressure"@en ;
+    rdfs:comment "Everyday worldly anxieties regarding financial stability, career achievement, and social status."@en .
+
+cw:GoldCoins a cw:VisualOrAuditoryMarker,
+        owl:NamedIndividual ;
+    rdfs:label "Gold Coins"@en .
+
+cw:GoldenHalo a cw:VisualOrAuditoryMarker,
+        owl:NamedIndividual ;
+    rdfs:label "Golden Halo"@en .
+
+cw:Mantra_CaishenArrival a cw:Mantra,
+        owl:NamedIndividual ;
+    rdfs:label "Mantra Caishen Arrival"@en .
+
+cw:Posting_CaishenBlessing a cw:PostingAction,
+        owl:NamedIndividual ;
+    rdfs:label "Posting Caishen Blessing"@en ;
+    cw:performedBy cw:CaishenBlessingPoster .
+
+cw:SacredAmplification_Caishen a cw:SacredAmplification,
+        owl:NamedIndividual ;
+    rdfs:label "Sacred Amplification Caishen"@en .
+
+cw:Weibo a cw:Platform,
+        owl:NamedIndividual ;
+    rdfs:label "Weibo"@en .
+
+cw:Yuanbao a cw:VisualOrAuditoryMarker,
+        owl:NamedIndividual ;
+    rdfs:label "Yuanbao"@en .
+

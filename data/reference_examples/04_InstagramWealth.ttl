@@ -1,0 +1,89 @@
+@prefix cw: <http://www.ontologydesignpatterns.org/ont/cyberwishing/cw.owl#> .
+@prefix ns1: <http://www.ontologydesignpatterns.org/ont/creativity/creon.owl#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+cw:Case_InstagramWealth a cw:CyberRitualCase,
+        owl:NamedIndividual ;
+    rdfs:label "Instagram Wealth Manifesting Case"@en ;
+    cw:circulatesOn cw:Instagram ;
+    cw:employsSignifier cw:SportsCarManifestingVideo ;
+    cw:hasPerformativeAction cw:Commenting_ClaimWealth,
+        cw:Posting_WealthManifesting ;
+    cw:resolvesIntoAffect cw:FinancialFreedom ;
+    cw:transformedVia cw:Remediation_LuxuryCar ;
+    cw:triggeredBy cw:MundanePressure_StatusAnxiety ;
+    rdfs:comment "A cyber-ritual case where a user posts a highly aestheticized sports car video to manifest financial freedom and relieve status anxiety."@en .
+
+cw:Commenting_ClaimWealth a cw:CommentingAction,
+        owl:NamedIndividual ;
+    rdfs:label "Commenting Claim Wealth"@en ;
+    ns1:hasPart cw:Emoji_PrayingHands,
+        cw:Mantra_ClaimEnergy ;
+    cw:performedBy cw:WealthClaimCommenter ;
+    rdfs:comment "The performative act of typing a manifesting mantra and emojis in the comment section to participate in the cyber-ritual."@en .
+
+cw:Emoji_PrayingHands a cw:Emoji,
+        owl:NamedIndividual ;
+    rdfs:label "Praying Hands Emoji"@en ;
+    rdfs:comment "The '🙏🙏🙏🙏' emoji used as a digital ritual gesture to physically type out reverence and receive positive energy."@en .
+
+cw:FinancialFreedom a cw:AffectiveOutcome,
+        owl:NamedIndividual ;
+    rdfs:label "Hope for Financial Freedom"@en ;
+    rdfs:comment "The affective outcome of feeling motivated and destined to achieve extreme wealth."@en .
+
+cw:Instagram a cw:Platform,
+        owl:NamedIndividual ;
+    rdfs:label "Instagram Platform"@en ;
+    rdfs:comment "A highly visual social media platform emphasizing lifestyle, aesthetics, and material success."@en .
+
+cw:LoFiBeatAndSlowMo a cw:VisualOrAuditoryMarker,
+        owl:NamedIndividual ;
+    rdfs:label "Lo-Fi Beat and Slow Motion"@en ;
+    rdfs:comment "Auditory and visual aesthetic markers used to elevate a mundane car video into a hypnotic, ritualistic experience."@en .
+
+cw:LuxurySportsCar a cw:SecularCommodity,
+        owl:NamedIndividual ;
+    rdfs:label "Luxury Sports Car"@en ;
+    rdfs:comment "The real-world secular commodity serving as the ultimate symbol of success."@en .
+
+cw:Mantra_ClaimEnergy a cw:Mantra,
+        owl:NamedIndividual ;
+    rdfs:label "Claim Energy Mantra"@en ;
+    cw:hasTextContent "I claim this positive energy" ;
+    rdfs:comment "The textual spell 'I claim this positive energy' used to verbally manifest and lock in the desire."@en .
+
+cw:MaterialisticUser a cw:Subject,
+        owl:NamedIndividual ;
+    rdfs:label "Materialistic User"@en ;
+    rdfs:comment "An Instagram user focusing on manifesting extreme financial wealth and luxury lifestyles."@en .
+
+cw:MundanePressure_StatusAnxiety a cw:MundanePressure,
+        owl:NamedIndividual ;
+    rdfs:label "Social Status Anxiety"@en ;
+    rdfs:comment "Anxiety driven by consumerism, peer pressure, and the desire for upward social mobility."@en .
+
+cw:Posting_WealthManifesting a cw:PostingAction,
+        owl:NamedIndividual ;
+    rdfs:label "Posting Wealth Manifesting"@en ;
+    cw:performedBy cw:MaterialisticUser ;
+    rdfs:comment "The performative act of sharing or saving videos of luxury cars and cash to align with the 'wealth frequency'."@en .
+
+cw:Remediation_LuxuryCar a cw:SymbolicEnchantment,
+        owl:NamedIndividual ;
+    rdfs:label "Luxury Car Fetishization"@en ;
+    rdfs:comment "The specific application of commodity fetishization strategy to a sports car video."@en .
+
+cw:SportsCarManifestingVideo a cw:VideoSignifier,
+        owl:NamedIndividual ;
+    rdfs:label "Sports Car Manifesting Video"@en ;
+    cw:containsSymbol cw:LoFiBeatAndSlowMo ;
+    cw:remediates cw:LuxurySportsCar ;
+    rdfs:comment "The digital signifier, a highly edited video of a sports car, used as a focal point for manifesting wealth."@en .
+
+cw:WealthClaimCommenter a cw:Subject,
+        owl:NamedIndividual ;
+    rdfs:label "Commenter Rammyy"@en ;
+    rdfs:comment "An Instagram user commenting on the sports car video to claim the wealth frequency."@en .
+

@@ -1,0 +1,76 @@
+@prefix cw: <http://www.ontologydesignpatterns.org/ont/cyberwishing/cw.owl#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+cw:Case_CatWish a cw:CyberRitualCase,
+        owl:NamedIndividual ;
+    rdfs:label "Cat Buddha Exam Wish Case"@en ;
+    cw:circulatesOn cw:Xiaohongshu ;
+    cw:employsSignifier cw:ExamCatImg ;
+    cw:hasPerformativeAction cw:Posting_ExamWish ;
+    cw:resolvesIntoAffect cw:MemeTherapy ;
+    cw:transformedVia cw:CatBuddha ;
+    cw:triggeredBy cw:ExamPressure ;
+    rdfs:comment "A cyber-wishing case in which a cat image is remediated as a playful Buddha-like signifier for exam-related luck."@en .
+
+cw:Cat a cw:Animal,
+        owl:NamedIndividual ;
+    rdfs:label "Cat Archetype"@en ;
+    rdfs:comment "A domestic animal archetype used as the source figure for a playful Buddha-like digital signifier."@en .
+
+cw:CatBuddha a cw:SacredHybridization,
+        owl:NamedIndividual ;
+    rdfs:label "Cat Buddha Remediation"@en ;
+    rdfs:comment "An animal memeification strategy in which a cat is visually and symbolically transformed into a Buddha-like wishing figure."@en .
+
+cw:ExamCatImg a cw:ImageSignifier,
+        owl:NamedIndividual ;
+    rdfs:label "Exam Cat Image"@en ;
+    cw:containsSymbol cw:KnittedKasaya,
+        cw:LotusCushion ;
+    cw:remediates cw:Cat ;
+    rdfs:comment "A remediated cat image that functions as a digital wishing signifier for academic success or exam luck."@en .
+
+cw:ExamPressure a cw:MundanePressure,
+        owl:NamedIndividual ;
+    rdfs:label "Exam Pressure"@en ;
+    rdfs:comment "A mundane pressure related to academic exams, certification tests, or performance evaluation."@en .
+
+cw:ExamWishPoster a cw:Subject,
+        owl:NamedIndividual ;
+    rdfs:label "Exam-Wishing User"@en ;
+    rdfs:comment "A subject who performs an exam-oriented cyber-wishing action by engaging with a Cat Buddha image."@en .
+
+cw:KnittedKasaya a cw:VisualOrAuditoryMarker,
+        owl:NamedIndividual ;
+    rdfs:label "Knitted Kasaya"@en ;
+    cw:remediates cw:Mahayana ;
+    rdfs:comment "A ritual symbol referring to a robe-like visual marker that gives the cat image a Buddhist or monk-like appearance."@en .
+
+cw:LotusCushion a cw:VisualOrAuditoryMarker,
+        owl:NamedIndividual ;
+    rdfs:label "Lotus Cushion"@en ;
+    cw:remediates cw:Mahayana ;
+    rdfs:comment "A ritual symbol based on the lotus seat motif, used to mark a figure as sacred, meditative, or Buddha-like."@en .
+
+cw:MemeTherapy a cw:AffectiveOutcome,
+        owl:NamedIndividual ;
+    rdfs:label "Meme Therapy"@en ;
+    rdfs:comment "An ironic comfort outcome in which humor, cuteness, and meme-based absurdity provide temporary relief from everyday pressure."@en .
+
+cw:Posting_ExamWish a cw:PostingAction,
+        owl:NamedIndividual ;
+    rdfs:label "Posting Exam Wish"@en ;
+    cw:performedBy cw:ExamWishPoster ;
+    rdfs:comment "The performative action of posting or sharing a digital signifier to express a wish for exam success."@en .
+
+cw:Xiaohongshu a cw:Platform,
+        owl:NamedIndividual ;
+    rdfs:label "Xiaohongshu Platform"@en ;
+    rdfs:comment "A Chinese social media and lifestyle-sharing platform where several cyber-wishing cases circulate."@en .
+
+cw:Mahayana a cw:TraditionalArchetype,
+        owl:NamedIndividual ;
+    rdfs:label "Mahayana Buddhist Archetype"@en ;
+    rdfs:comment "A traditional Buddhist archetype providing visual and conceptual motifs such as lotus seats, robes, meditative posture, and sacred aura."@en .
+

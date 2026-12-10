@@ -1,0 +1,63 @@
+@prefix cw: <http://www.ontologydesignpatterns.org/ont/cyberwishing/cw.owl#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+cw:Case_ManifestingKardashian a cw:CyberRitualCase,
+        owl:NamedIndividual ;
+    rdfs:label "Manifesting Kardashian Case"@en ;
+    cw:circulatesOn cw:Xiaohongshu ;
+    cw:employsSignifier cw:KrisJennerMemeImg ;
+    cw:hasPerformativeAction cw:Posting_ManifestingSpell ;
+    cw:resolvesIntoAffect cw:WealthDelusion ;
+    cw:transformedVia cw:PopIdolGod ;
+    cw:triggeredBy cw:CareerWealth ;
+    rdfs:comment "A cyber-ritual case where a user posts a Kris Jenner meme to manifest wealth, career success, and multi-identities."@en .
+
+cw:CareerWealth a cw:MundanePressure,
+        owl:NamedIndividual ;
+    rdfs:label "Career and Wealth Pressure"@en ;
+    rdfs:comment "Everyday worldly anxieties regarding financial stability, career achievement, and social status."@en .
+
+cw:KardashianManifestingPoster a cw:Subject,
+        owl:NamedIndividual ;
+    rdfs:label "Ambitious User"@en ;
+    rdfs:comment "A Xiaohongshu user participating in the manifesting trend to seek wealth and career success."@en .
+
+cw:KrisJennerMemeImg a cw:ImageSignifier,
+        owl:NamedIndividual ;
+    rdfs:label "Kris Jenner Meme Image"@en ;
+    cw:containsSymbol cw:ManifestingMantraText ;
+    cw:remediates cw:KrisJennerPopIcon ;
+    rdfs:comment "A meme image featuring Kris Jenner in various professional outfits, used as a digital signifier for wealth and success."@en .
+
+cw:KrisJennerPopIcon a cw:ModernArchetype,
+        owl:NamedIndividual ;
+    rdfs:label "Kris Jenner Pop Icon"@en ;
+    rdfs:comment "The modern pop-culture archetype representing extreme wealth, successful motherhood, and a multifaceted career."@en .
+
+cw:ManifestingMantraText a cw:Mantra,
+        owl:NamedIndividual ;
+    rdfs:label "Manifesting Mantra Text"@en ;
+    rdfs:comment "The textual incantation used in the post, such as 'I'm a mother, a millionaire...', acting as a modern ritual symbol."@en .
+
+cw:PopIdolGod a cw:SecularIdolDeification,
+        owl:NamedIndividual ;
+    rdfs:label "Playful Remediation of Pop Idol"@en ;
+    rdfs:comment "The strategy of using secular pop-culture idols and their quotes humorously as wishing targets."@en .
+
+cw:Posting_ManifestingSpell a cw:PostingAction,
+        owl:NamedIndividual ;
+    rdfs:label "Posting Manifesting Spell"@en ;
+    cw:performedBy cw:KardashianManifestingPoster ;
+    rdfs:comment "The performative act of publishing the Kris Jenner meme with a specific text to invoke the manifesting effect."@en .
+
+cw:WealthDelusion a cw:AffectiveOutcome,
+        owl:NamedIndividual ;
+    rdfs:label "Ironic Comfort of Wealth Delusion"@en ;
+    rdfs:comment "A sense of empowerment and relief gained through the playful, meme-based delusion of being as rich and successful as a Kardashian."@en .
+
+cw:Xiaohongshu a cw:Platform,
+        owl:NamedIndividual ;
+    rdfs:label "Xiaohongshu Platform"@en ;
+    rdfs:comment "A Chinese social media and lifestyle-sharing platform where several cyber-wishing cases circulate."@en .
+

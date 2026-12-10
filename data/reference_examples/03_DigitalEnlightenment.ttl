@@ -1,0 +1,52 @@
+@prefix cw: <http://www.ontologydesignpatterns.org/ont/cyberwishing/cw.owl#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+cw:Case_DigitalEnlightenment a cw:CyberRitualCase,
+        owl:NamedIndividual ;
+    rdfs:label "Digital Enlightenment Case"@en ;
+    cw:circulatesOn cw:Tiktok ;
+    cw:employsSignifier cw:MeditatingBuddhaImage ;
+    cw:hasPerformativeAction cw:Posting_BuddhaPhoto ;
+    cw:transformedVia cw:PsychedelicAestheticRemediation ;
+    rdfs:comment "A social media photo post featuring an AI-labelled image of a meditating Buddha in a luminous natural setting."@en .
+
+cw:DigitalEnlightenmentPoster a cw:Subject,
+        owl:NamedIndividual ;
+    rdfs:label "Post publisher"@en .
+
+cw:GoldenHalo_BuddhaPhoto a cw:VisualOrAuditoryMarker,
+        owl:NamedIndividual ;
+    rdfs:label "Golden Halo"@en .
+
+cw:LotusFlowers_BuddhaPhoto a cw:VisualOrAuditoryMarker,
+        owl:NamedIndividual ;
+    rdfs:label "Lotus Flowers"@en .
+
+cw:Mahayana a cw:TraditionalArchetype,
+        owl:NamedIndividual ;
+    rdfs:label "Mahayana Buddhist Archetype"@en ;
+    rdfs:comment "A traditional Buddhist archetype providing visual and conceptual motifs such as lotus seats, robes, meditative posture, and sacred aura."@en .
+
+cw:MeditatingBuddhaImage a cw:ImageSignifier,
+        owl:NamedIndividual ;
+    rdfs:label "Meditating Buddha Image"@en ;
+    cw:containsSymbol cw:GoldenHalo_BuddhaPhoto,
+        cw:LotusFlowers_BuddhaPhoto ;
+    cw:remediates cw:Mahayana ;
+    rdfs:comment "A still image of a meditating Buddha with a luminous golden halo, natural scenery and lotus flowers."@en .
+
+cw:Posting_BuddhaPhoto a cw:PostingAction,
+        owl:NamedIndividual ;
+    rdfs:label "Posting Buddha Photo"@en ;
+    cw:performedBy cw:DigitalEnlightenmentPoster .
+
+cw:PsychedelicAestheticRemediation a cw:SacredAmplification,
+        owl:NamedIndividual ;
+    rdfs:label "Sacred visual amplification"@en ;
+    rdfs:comment "The already sacred figure is presented with a prominent luminous halo and stylized scenery."@en .
+
+cw:Tiktok a cw:Platform,
+        owl:NamedIndividual ;
+    rdfs:label "TikTok Platform"@en .
+

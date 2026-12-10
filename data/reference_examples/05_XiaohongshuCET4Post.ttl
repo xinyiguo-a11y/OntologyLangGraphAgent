@@ -1,0 +1,57 @@
+@prefix creon: <http://www.ontologydesignpatterns.org/ont/creativity/creon.owl#> .
+@prefix cw: <http://www.ontologydesignpatterns.org/ont/cyberwishing/cw.owl#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+cw:Case_XiaohongshuCET4Post a cw:CyberRitualCase,
+        owl:NamedIndividual ;
+    rdfs:label "Xiaohongshu CET-4 Post Case"@en ;
+    cw:circulatesOn cw:Xiaohongshu ;
+    cw:employsSignifier cw:CET4ManifestationImage ;
+    cw:hasPerformativeAction cw:Posting_CET4Manifestation ;
+    cw:transformedVia cw:PopIdolGod ;
+    cw:triggeredBy cw:ExamPressure ;
+    rdfs:comment "A post combining a pop-culture portrait with a CET certificate and the title 四级过过过."@en .
+
+cw:CET4ManifestationImage a cw:ImageSignifier,
+        owl:NamedIndividual ;
+    rdfs:label "CET Exam Manifestation Image"@en ;
+    cw:remediates cw:KrisJennerPopIcon ;
+    rdfs:comment "A portrait holding a CET certificate, paired with a wish for passing CET-4."@en .
+
+cw:CET4Poster a cw:Subject,
+        owl:NamedIndividual ;
+    rdfs:label "Post publisher"@en .
+
+cw:ExamPressure a cw:MundanePressure,
+        owl:NamedIndividual ;
+    rdfs:label "Exam Pressure"@en ;
+    rdfs:comment "A mundane pressure related to academic exams, certification tests, or performance evaluation."@en .
+
+cw:KrisJennerPopIcon a cw:ModernArchetype,
+        owl:NamedIndividual ;
+    rdfs:label "Kris Jenner Pop Icon"@en ;
+    rdfs:comment "The modern pop-culture archetype representing extreme wealth, successful motherhood, and a multifaceted career."@en .
+
+cw:Mantra_CET4Success a cw:Mantra,
+        owl:NamedIndividual ;
+    rdfs:label "CET-4 Success Mantra"@en ;
+    cw:hasTextContent "四级过过过" ;
+    rdfs:comment "The formulaic wish in the visible post title."@en .
+
+cw:PopIdolGod a cw:SecularIdolDeification,
+        owl:NamedIndividual ;
+    rdfs:label "Playful Remediation of Pop Idol"@en ;
+    rdfs:comment "The strategy of using secular pop-culture idols and their quotes humorously as wishing targets."@en .
+
+cw:Posting_CET4Manifestation a cw:PostingAction,
+        owl:NamedIndividual ;
+    rdfs:label "Posting CET-4 Manifestation"@en ;
+    creon:hasPart cw:Mantra_CET4Success ;
+    cw:performedBy cw:CET4Poster .
+
+cw:Xiaohongshu a cw:Platform,
+        owl:NamedIndividual ;
+    rdfs:label "Xiaohongshu Platform"@en ;
+    rdfs:comment "A Chinese social media and lifestyle-sharing platform where several cyber-wishing cases circulate."@en .
+

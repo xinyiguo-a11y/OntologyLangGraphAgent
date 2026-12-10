@@ -1,0 +1,64 @@
+@prefix cw: <http://www.ontologydesignpatterns.org/ont/cyberwishing/cw.owl#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+cw:Case_GuanyinWishFulfillment a cw:CyberRitualCase,
+        owl:NamedIndividual ;
+    rdfs:label "Guanyin Wish Fulfillment Case"@en ;
+    cw:circulatesOn cw:Xiaohongshu ;
+    cw:employsSignifier cw:GuanyinWishImg ;
+    cw:hasPerformativeAction cw:Posting_GuanyinWish ;
+    cw:resolvesIntoAffect cw:RomanticFulfillment ;
+    cw:transformedVia cw:SacredAmplification_Guanyin ;
+    cw:triggeredBy cw:MundanePressure_RomanticFutureUncertainty .
+
+cw:CloudAesthetic a cw:VisualOrAuditoryMarker,
+        owl:NamedIndividual ;
+    rdfs:label "Cloud Aesthetic"@en .
+
+cw:GoldenAura a cw:VisualOrAuditoryMarker,
+        owl:NamedIndividual ;
+    rdfs:label "Golden Aura"@en .
+
+cw:Guanyin a cw:TraditionalArchetype,
+        owl:NamedIndividual ;
+    rdfs:label "Guanyin"@en .
+
+cw:GuanyinWishImg a cw:ImageSignifier,
+        owl:NamedIndividual ;
+    rdfs:label "Guanyin Wish Img"@en ;
+    cw:containsSymbol cw:CloudAesthetic,
+        cw:GoldenAura,
+        cw:Mantra_WishImmediatelyRealized ;
+    cw:remediates cw:Guanyin .
+
+cw:GuanyinWishPoster a cw:Subject,
+        owl:NamedIndividual ;
+    rdfs:label "Guanyin Wish Poster"@en .
+
+cw:Mantra_WishImmediatelyRealized a cw:Mantra,
+        owl:NamedIndividual ;
+    rdfs:label "Mantra Wish Immediately Realized"@en .
+
+cw:MundanePressure_RomanticFutureUncertainty a cw:MundanePressure,
+        owl:NamedIndividual ;
+    rdfs:label "Mundane Pressure Romantic Future Uncertainty"@en .
+
+cw:Posting_GuanyinWish a cw:PostingAction,
+        owl:NamedIndividual ;
+    rdfs:label "Posting Guanyin Wish"@en ;
+    cw:performedBy cw:GuanyinWishPoster .
+
+cw:RomanticFulfillment a cw:AffectiveOutcome,
+        owl:NamedIndividual ;
+    rdfs:label "Romantic Fulfillment"@en .
+
+cw:SacredAmplification_Guanyin a cw:SacredAmplification,
+        owl:NamedIndividual ;
+    rdfs:label "Sacred Amplification Guanyin"@en .
+
+cw:Xiaohongshu a cw:Platform,
+        owl:NamedIndividual ;
+    rdfs:label "Xiaohongshu Platform"@en ;
+    rdfs:comment "A Chinese social media and lifestyle-sharing platform where several cyber-wishing cases circulate."@en .
+
