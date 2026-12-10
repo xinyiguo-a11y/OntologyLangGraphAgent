@@ -1,0 +1,1449 @@
+@prefix cw: <http://www.ontologydesignpatterns.org/ont/cyberwishing/cw.owl#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# ABox only, to be used with WiSHGraph.ttl (v4.0, September 2026).
+# Extraction from the three supplied screenshots; original URLs could not be retrieved.
+# Only existing ontology classes/properties and standard RDF/OWL annotations are used.
+# Pressure, strategy and affect are analytical interpretations; affect means intended,
+# not empirically demonstrated, resolution. No comments or unseen media are invented.
+# Platform UI metadata is recorded in rdfs:comment because no corresponding data
+# properties exist in the supplied ontology. Each source URL is preserved verbatim.
+
+############################################################
+# Case 1 — Xiaohongshu: Kardashian-themed manifestation avatar
+############################################################
+
+cw:Case_ManifestationAvatar_XHS a owl:NamedIndividual, cw:CyberRitualCase ;
+    rdfs:label "Everything happens in your favor — manifestation avatar"@en ;
+    cw:hasSourceURL "https://xhslink.com/o/8N4yhjKM2yq"^^xsd:anyURI ;
+    cw:circulatesOn cw:Platform_Xiaohongshu ;
+    cw:hasPerformativeAction cw:Posting_ManifestationAvatar_XHS ;
+    cw:employsSignifier cw:Signifier_ManifestationAvatar_XHS ;
+    cw:transformedVia cw:Strategy_CelebrityWishAvatar ;
+    cw:triggeredBy cw:Pressure_GeneralWishFulfillment ;
+    cw:resolvesIntoAffect cw:Affect_OptimisticReassurance ;
+    rdfs:comment "Observed source: IGETIWANT.webp; first image of a six-image carousel (1/6). Remaining five images and comment contents are unavailable. Displayed date: 9/30 (year unknown); location label: Guangdong; originality declared. Screenshot engagement: 429 likes, 93 favorites, 7 comments. Platform recommendation: 卡戴珊太后显化头像 (not an author hashtag). No evidence that anyone actually adopted the image as an avatar."@en ;
+    rdfs:comment "Caption/title: 一切发生皆有利于你⭐✨"@zh ;
+    rdfs:comment "Hashtags: #一切发生皆有利于我 #显化法则 #显化头像 #爱你老己 #卡戴珊显化 #显化"@zh .
+
+cw:Platform_Xiaohongshu a owl:NamedIndividual, cw:Platform ;
+    rdfs:label "Xiaohongshu (RedNote)"@en .
+
+cw:Subject_ManifestationAvatar_XHS a owl:NamedIndividual, cw:Subject ;
+    rdfs:label "哑光菩萨上二手航母渡劫"@zh ;
+    rdfs:comment "Displayed posting account; the username itself is not evidence of religious belief or identity."@en .
+
+cw:Posting_ManifestationAvatar_XHS a owl:NamedIndividual, cw:PostingAction ;
+    rdfs:label "Posting a celebrity-themed manifestation avatar"@en ;
+    cw:performedBy cw:Subject_ManifestationAvatar_XHS .
+
+cw:Signifier_ManifestationAvatar_XHS a owl:NamedIndividual, cw:ImageSignifier ;
+    rdfs:label "Glitter-covered celebrity manifestation portrait"@en ;
+    cw:remediates cw:Archetype_KardashianMatriarchMotif ;
+    cw:containsSymbol cw:Symbol_IGetEverythingIWant, cw:Symbol_EverythingFavorsYou,
+        cw:Symbol_EverythingFavorsMe, cw:Symbol_StarEmoji_XHS, cw:Symbol_SparklesEmoji_XHS,
+        cw:Symbol_SilverGlitter, cw:Symbol_StarburstLight, cw:Symbol_EmphaticTypography ;
+    rdfs:comment "Visible image: close-up portrait of a short dark-haired woman with styled makeup, prominent eyelashes, glossy lips and a pale lavender/white garment; silver glitter background, dense multicolored cross-shaped light flares over background and portrait, large uppercase white lettering on thick black rounded backing. Text arranged over three lines: I GET / EVERYTHING / I WANT. The portrait's specific personal identity is not independently verified; the Kardashian association is grounded in the hashtag and recommendation text."@en .
+
+cw:Archetype_KardashianMatriarchMotif a owl:NamedIndividual, cw:ModernArchetype ;
+    rdfs:label "Kardashian matriarch manifestation motif"@en ;
+    rdfs:comment "Text-grounded pop-cultural source: #卡戴珊显化 and the platform recommendation 卡戴珊太后显化头像. The exact person's identity is not asserted from appearance alone."@en .
+
+cw:Strategy_CelebrityWishAvatar a owl:NamedIndividual, cw:SecularIdolDeification ;
+    rdfs:label "Celebrity image reframed as a manifestation avatar"@en ;
+    rdfs:comment "Inferred from manifestation/ avatar hashtags, the celebrity motif, visual radiance and wish-fulfillment declaration. The celebrity is framed as an aspirational wishing icon; literal divinity or religious belief is not asserted. Glitter alone does not establish an already sacred source or SacredAmplification."@en .
+
+cw:Pressure_GeneralWishFulfillment a owl:NamedIndividual, cw:SecularPressure ;
+    rdfs:label "Unspecified desire for favorable outcomes and wish fulfillment"@en ;
+    rdfs:comment "Inferred from I GET EVERYTHING I WANT and 一切发生皆有利于你/我. The specific life domain and severity of pressure are unknown; neither MundanePressure nor ExistentialPressure is forced."@en .
+
+cw:Affect_OptimisticReassurance a owl:NamedIndividual, cw:AffectiveOutcome ;
+    rdfs:label "Optimistic reassurance and perceived agency"@en ;
+    rdfs:comment "Inferred intended affect: reassurance that events will favor the addressee and confidence in attaining desires; not an observed psychological state."@en .
+
+cw:Symbol_IGetEverythingIWant a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "I GET EVERYTHING I WANT"@en ;
+    cw:hasTextContent "I GET EVERYTHING I WANT"^^xsd:string ;
+    rdfs:comment "Image overlay; first-person present-tense affirmation of comprehensive wish fulfillment."@en .
+
+cw:Symbol_EverythingFavorsYou a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "一切发生皆有利于你"@zh ;
+    cw:hasTextContent "一切发生皆有利于你"^^xsd:string ;
+    rdfs:comment "Caption affirmation addressed to the reader: Everything that happens works in your favor."@en .
+
+cw:Symbol_EverythingFavorsMe a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "一切发生皆有利于我"@zh ;
+    cw:hasTextContent "一切发生皆有利于我"^^xsd:string ;
+    rdfs:comment "Formulaic first-person affirmation embedded in the hashtag #一切发生皆有利于我; distinct from the second-person caption."@en .
+
+cw:Symbol_StarEmoji_XHS a owl:NamedIndividual, cw:Emoji ;
+    rdfs:label "⭐" ; rdfs:comment "Star emoji following the caption affirmation."@en .
+
+cw:Symbol_SparklesEmoji_XHS a owl:NamedIndividual, cw:Emoji ;
+    rdfs:label "✨" ; rdfs:comment "Sparkles emoji following the star; echoes the image's glitter."@en .
+
+cw:Symbol_SilverGlitter a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Silver glitter background"@en ;
+    rdfs:comment "Dense shimmering silver decorative texture, producing a glamorous and extraordinary visual atmosphere."@en .
+
+cw:Symbol_StarburstLight a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Radiant starburst light effects"@en ;
+    rdfs:comment "Numerous bright, multicolored cross-shaped lens-flare-like sparkles across the background, hair and portrait; not a distinct religious halo."@en .
+
+cw:Symbol_EmphaticTypography a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Emphatic affirmation typography"@en ;
+    rdfs:comment "Large white capital letters on thick black backing in three lines emphasize the mantra's declarative force."@en .
+
+############################################################
+# Case 2 — Instagram: Santa and the RAM pickup truck
+############################################################
+
+cw:Case_ChristmasTruck_Instagram a owl:NamedIndividual, cw:CyberRitualCase ;
+    rdfs:label "Dear Santa — Christmas pickup truck wish"@en ;
+    cw:hasSourceURL "https://www.instagram.com/p/DeAQJ0IAR3Z/?fqnt=cnpnb3ZubmdkYW9j"^^xsd:anyURI ;
+    cw:circulatesOn cw:Platform_Instagram ;
+    cw:hasPerformativeAction cw:Posting_ChristmasTruck_Instagram ;
+    cw:employsSignifier cw:Signifier_ChristmasTruck_Instagram ;
+    cw:transformedVia cw:Strategy_SantaCommodityHybridization ;
+    cw:triggeredBy cw:Pressure_DesiredVehicle ;
+    cw:resolvesIntoAffect cw:Affect_PlayfulGiftAnticipation ;
+    rdfs:comment "Observed source: christmasWish.webp; image 1 of 6. Account attribution: super_sport_ens and 2 others; other collaborators are unnamed. Platform displays AI content. Visible engagement: 696 comments and 37.7K on the repost-style double-arrow icon; like count is not displayed (only Likes). No publication date, remaining slides, full caption or comment text available. The AI label is observed; generation method is not independently verified."@en ;
+    rdfs:comment "Visible caption: Querido Santa [Santa-face emoji] me he portado bien todo el año y esto es lo único que pido para navidad ... (truncated by interface; bracketed emoji description is editorial)."@es .
+
+cw:Platform_Instagram a owl:NamedIndividual, cw:Platform ;
+    rdfs:label "Instagram"@en .
+
+cw:Subject_ChristmasTruck_Instagram a owl:NamedIndividual, cw:Subject ;
+    rdfs:label "super_sport_ens" ;
+    rdfs:comment "Displayed principal account; two additional collaborators are indicated but not named. No anonymous individuals are fabricated."@en .
+
+cw:Posting_ChristmasTruck_Instagram a owl:NamedIndividual, cw:PostingAction ;
+    rdfs:label "Publishing a Christmas vehicle wish"@en ;
+    cw:performedBy cw:Subject_ChristmasTruck_Instagram .
+
+cw:Signifier_ChristmasTruck_Instagram a owl:NamedIndividual, cw:ImageSignifier ;
+    rdfs:label "Santa delivering a crane-suspended RAM TRX through a chimney"@en ;
+    cw:remediates cw:Archetype_SantaClaus, cw:Archetype_RAM_TRX ;
+    cw:containsSymbol cw:Symbol_DearSantaFormula, cw:Symbol_SantaEmoji_Instagram,
+        cw:Symbol_SantaCostume, cw:Symbol_ChimneyGiftDelivery, cw:Symbol_CraneSuspendedTruck,
+        cw:Symbol_ChristmasLights, cw:Symbol_SnowyChristmasNight ;
+    rdfs:comment "Visible image: Santa in a red suit and cap with white trim, black belt and boots stands on a snow-covered pitched roof, bracing a large black pickup suspended by crane hook and lifting straps above a red-brick chimney. Truck has oversized treaded tires, illuminated red tail lamps, RAM and TRX lettering, a visible 6.2L marking and Super Sport Ens plate. A ladder leans against the roof; warm string lights line the eaves; a lit Christmas tree, neighboring house lights and snowy conifer silhouettes appear against the dark snowfall. AI content label visible in the interface. The scene is an imaginative oversized gift-delivery depiction, not evidence that a vehicle was received."@en .
+
+cw:Archetype_SantaClaus a owl:NamedIndividual, cw:TraditionalArchetype ;
+    rdfs:label "Santa Claus"@en ;
+    rdfs:comment "Traditional cultural gift-giving and wish-granting figure; supported by costume and the explicit address Querido Santa. Cultural classification does not imply a religious deity."@en .
+
+cw:Archetype_RAM_TRX a owl:NamedIndividual, cw:SecularCommodity ;
+    rdfs:label "RAM TRX pickup truck"@en ;
+    rdfs:comment "Material object of the wish; RAM and TRX markings are visible on the vehicle. No purchase, price, or exact model year asserted."@en .
+
+cw:Strategy_SantaCommodityHybridization a owl:NamedIndividual, cw:SacredHybridization ;
+    rdfs:label "Traditional Christmas gift ritual combined with a secular luxury vehicle"@en ;
+    rdfs:comment "Inferred strategy: combines the traditional cultural wish-granting role of Santa and chimney delivery with an oversized consumer commodity. The crane adapts the gift-delivery convention to the vehicle. SacredHybridization is used in the ontology's broader ritual-role sense, not as evidence of religious sacredness."@en .
+
+cw:Pressure_DesiredVehicle a owl:NamedIndividual, cw:MundanePressure ;
+    rdfs:label "Material aspiration to receive a desired pickup truck"@en ;
+    rdfs:comment "Inferred from the visible Christmas request and prominently depicted truck. No specific financial hardship, ownership status or serious anxiety is asserted."@en .
+
+cw:Affect_PlayfulGiftAnticipation a owl:NamedIndividual, cw:AffectiveOutcome ;
+    rdfs:label "Playful anticipation and imagined material wish fulfillment"@en ;
+    rdfs:comment "Inferred intended affect from a humorous impossible-scale gift delivery and formulaic Christmas request; sincerity and actual emotional response are unknown."@en .
+
+cw:Symbol_DearSantaFormula a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "Dear Santa Christmas wish formula"@en ;
+    cw:hasTextContent "Querido Santa me he portado bien todo el año y esto es lo único que pido para navidad"^^xsd:string ;
+    rdfs:comment "Visible textual portion of a conventional wish-request formula (Dear Santa, I have behaved well all year and this is the only thing I ask for Christmas). The intervening emoji is modeled separately; the interface truncation ellipsis is not treated as original caption text. No missing ending is reconstructed."@en .
+
+cw:Symbol_SantaEmoji_Instagram a owl:NamedIndividual, cw:Emoji ;
+    rdfs:label "Santa-face emoji"@en ;
+    rdfs:comment "Yellow face with Santa-style red and white hat and moustache, directly following Querido Santa; exact Unicode sequence cannot be verified from a raster screenshot."@en .
+
+cw:Symbol_SantaCostume a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Red and white Santa costume"@en ;
+    rdfs:comment "Red hat and suit, white trim, black belt and boots visually establish the traditional gift-giving role."@en .
+
+cw:Symbol_ChimneyGiftDelivery a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Rooftop chimney gift-delivery motif"@en ;
+    rdfs:comment "Brick chimney, rooftop and Santa's delivery action evoke the Christmas gift-delivery ritual."@en .
+
+cw:Symbol_CraneSuspendedTruck a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Exaggerated crane-assisted gift delivery"@en ;
+    rdfs:comment "Crane hook and lifting straps suspend the large truck above the small chimney; the exaggerated scale visually stages an otherwise impractical wish as a delivered gift."@en .
+
+cw:Symbol_ChristmasLights a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Warm Christmas lights and illuminated tree"@en ;
+    rdfs:comment "Golden string lights along the roof and a lighted tree in the background situate the scene in Christmas festivities."@en .
+
+cw:Symbol_SnowyChristmasNight a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Snowy Christmas night setting"@en ;
+    rdfs:comment "Falling snow, snow-covered rooftop, dark blue night sky and distant snowy trees reinforce the conventional Christmas atmosphere."@en .
+
+############################################################
+# Case 3 — X: Luxury jewelry manifestation video
+############################################################
+
+cw:Case_LuxuryLife_X a owl:NamedIndividual, cw:CyberRitualCase ;
+    rdfs:label "Life cause I manifest it — luxury jewelry video"@en ;
+    cw:hasSourceURL "https://x.com/choseyoureality/status/2128470622368055548?s=46"^^xsd:anyURI ;
+    cw:circulatesOn cw:Platform_X ;
+    cw:hasPerformativeAction cw:Posting_LuxuryLife_X ;
+    cw:employsSignifier cw:Signifier_LuxuryLife_X ;
+    cw:transformedVia cw:Strategy_LuxuryVisualization ;
+    cw:triggeredBy cw:Pressure_AspirationalLuxury ;
+    cw:resolvesIntoAffect cw:Affect_AspirationalConfidence ;
+    rdfs:comment "Observed source: 634132a93ead8c5c902c0f5c8b6a81e8.webp. Displayed account: candy (@choseyoureality); From ines attribution appears above the account name and indicates a media credit, not a verified collaborator or ritual participant. Screenshot engagement: 1 reply, 106 reposts, 839 likes; no visible bookmark or share counts. Video UI displays -0:07 remaining and 1x speed; full duration, soundtrack, other frames, comment text and publication date are unknown."@en ;
+    rdfs:comment "Caption: Life cause I manifest it !"@en .
+
+cw:Platform_X a owl:NamedIndividual, cw:Platform ;
+    rdfs:label "X (Twitter)"@en .
+
+cw:Subject_LuxuryLife_X a owl:NamedIndividual, cw:Subject ;
+    rdfs:label "candy (@choseyoureality)" ;
+    rdfs:comment "Displayed publishing account; not equated with the person depicted or the media source credit."@en .
+
+cw:Posting_LuxuryLife_X a owl:NamedIndividual, cw:PostingAction ;
+    rdfs:label "Sharing an aspirational luxury video with a manifestation declaration"@en ;
+    cw:performedBy cw:Subject_LuxuryLife_X .
+
+cw:Signifier_LuxuryLife_X a owl:NamedIndividual, cw:VideoSignifier ;
+    rdfs:label "Luxury jewelry display video"@en ;
+    cw:remediates cw:Archetype_LuxuryJewelry ;
+    cw:containsSymbol cw:Symbol_LifeCauseIManifestIt, cw:Symbol_AbundantGemstones,
+        cw:Symbol_JewelryDisplayGesture, cw:Symbol_GlamorousStyling ;
+    rdfs:comment "Visible video frame: blonde-haired woman wearing large dark sunglasses and light-colored clothing, with both hands held close to the mouth to prominently display many oversized clear faceted-stone rings, a large green stone ring and large green-and-clear drop earrings. Ring designs include clustered floral/bow-like and large single-stone forms. Interior background shows pale upholstered seats with red cushions, dark framing and reflective panels. Gemstones are diamond-like/emerald-colored by appearance only; actual materials, value, ownership and the woman's identity are unverified. No religious iconography, caption emoji or overlaid ritual text is visible in the supplied video frame; audio and motion are unavailable."@en .
+
+cw:Archetype_LuxuryJewelry a owl:NamedIndividual, cw:SecularCommodity ;
+    rdfs:label "Luxury gemstone jewelry"@en ;
+    rdfs:comment "A material wealth motif represented by multiple oversized rings and earrings. The pictured wearer is not identified as a celebrity or separately classified as a ModernArchetype without supporting evidence."@en .
+
+cw:Strategy_LuxuryVisualization a owl:NamedIndividual, cw:SymbolicEnchantment ;
+    rdfs:label "Luxury imagery reframed as a manifestation object"@en ;
+    rdfs:comment "Inferred from the conjunction of luxury imagery and explicit manifesting caption: material goods are used to visualize a desired lifestyle and are framed as a medium of wish fulfillment. No explicit supernatural claim or actual efficacy is established."@en .
+
+cw:Pressure_AspirationalLuxury a owl:NamedIndividual, cw:MundanePressure ;
+    rdfs:label "Aspirational desire for wealth and a luxurious lifestyle"@en ;
+    rdfs:comment "Inferred from the luxury display and first-person manifesting caption. No actual financial difficulties, social-status anxiety or personal wealth level asserted."@en .
+
+cw:Affect_AspirationalConfidence a owl:NamedIndividual, cw:AffectiveOutcome ;
+    rdfs:label "Aspirational confidence and imagined abundance"@en ;
+    rdfs:comment "Inferred intended affect: confidence in bringing a desired luxurious life into being and visualization of abundance. Not evidence of real wealth or a measured psychological outcome."@en .
+
+cw:Symbol_LifeCauseIManifestIt a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "Life cause I manifest it !"@en ;
+    cw:hasTextContent "Life cause I manifest it !"^^xsd:string ;
+    rdfs:comment "Exact visible caption, including spacing before the exclamation mark; treated as a first-person declarative manifestation formula in the context of the video."@en .
+
+cw:Symbol_AbundantGemstones a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Abundance of oversized glittering gemstones"@en ;
+    rdfs:comment "Numerous large clear faceted stones, a prominent green ring and green-and-clear drop earrings form a conspicuous abundance motif. This is the visual marker, distinct from the commodity archetype itself."@en .
+
+cw:Symbol_JewelryDisplayGesture a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Hands prominently displaying rings"@en ;
+    rdfs:comment "Both hands are raised to the mouth, arranging the rings in the foreground. This is a depicted visual pose, not a separately observed performative action by the account holder."@en .
+
+cw:Symbol_GlamorousStyling a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Glamorous lifestyle styling"@en ;
+    rdfs:comment "Large dark sunglasses, styled blonde hair and coordinated jewelry reinforce the aspirational visual framing; no specific brand or identity is inferred."@en .
+
+# Cases 4–7 appended from four additional supplied screenshots.
+# Original URLs could not be retrieved. The previous three cases are preserved verbatim.
+# Inferred strategies, pressures and intended affect are documented; unseen media and comments are not asserted.
+
+############################################################
+# Case 4 — Rich girl era manifestation
+############################################################
+
+cw:Case_RichGirlEra_IG a owl:NamedIndividual, cw:CyberRitualCase ;
+    rdfs:label "Rich girl era manifestation"@en ;
+    rdfs:comment "Observed source: Manifestcash.webp. Instagram screenshot; 3 likes; comment and share controls visible without counts. Publication date not visible. Audio attribution displayed: Bandplay · ALL I KNOW (any further title text is truncated). Original URL could not be retrieved; no unseen frames or comments are asserted."@en, "Caption: Let’s #manifest our Rich Girl Era together Sis! #fyp #explore #trending #viral"@en ;
+    cw:hasSourceURL "https://www.instagram.com/p/DdWn3NvRso0/?hvrq=NDR5Mm44NmswYzFt"^^xsd:anyURI ;
+    cw:circulatesOn cw:Platform_Instagram ;
+    cw:hasPerformativeAction cw:Posting_RichGirlEra_IG ;
+    cw:employsSignifier cw:Signifier_RichGirlEra_IG ;
+    cw:transformedVia cw:Strategy_RichGirlEra_IG ;
+    cw:triggeredBy cw:Pressure_RichGirlEra_IG ;
+    cw:resolvesIntoAffect cw:Affect_RichGirlEra_IG .
+
+cw:Subject_RichGirlEra_IG a owl:NamedIndividual, cw:Subject ;
+    rdfs:label "ceoteezy_"@en ;
+    rdfs:comment "Displayed posting account only; personal identity and beliefs are not asserted."@en .
+
+cw:Posting_RichGirlEra_IG a owl:NamedIndividual, cw:PostingAction ;
+    rdfs:label "Posting material manifestation imagery and inviting collective manifestation"@en ;
+    cw:performedBy cw:Subject_RichGirlEra_IG .
+
+cw:Signifier_RichGirlEra_IG a owl:NamedIndividual, cw:RemediatedSignifier ;
+    rdfs:label "Pink luxury car, cash and pendant manifestation media"@en ;
+    rdfs:comment "Visible composition: front view of pink Mercedes-Benz G-Class-style vehicle (star emblem and boxy windshield; exact model/trim unverified), a large pink gift bow and bouquet of pink/red roses on hood, two foreground hands with long pink manicured nails and gold-colored decorative details. One hand holds a fine chain with a pointed yellow stone-like pendant; the other holds a fan of banknotes visibly marked 100 with Benjamin Franklin portrait. Warm directional lighting, white serif affirmation over windshield and decorative pink/gold four-point sparkles. Authenticity and exact amount of money, stone material and ownership are not established."@en, "Only one screenshot is available. The Instagram soundtrack label is evidence of an associated audio track, not proof of video modality, playback or lyrics. The parent RemediatedSignifier class is used until the primary modality can be verified."@en ;
+    cw:remediates cw:Archetype_PinkLuxuryCar, cw:Archetype_USDollarCash ;
+    cw:containsSymbol cw:Symbol_ManifestingMyRichGirlEra, cw:Symbol_ManifestOurRichGirlEraTogether, cw:Symbol_SparklesEmoji_RichGirl, cw:Symbol_PinkLuxuryAesthetic, cw:Symbol_GiftBow_RichGirl, cw:Symbol_RoseBouquet_RichGirl, cw:Symbol_FannedBanknotes_RichGirl, cw:Symbol_YellowPendant_RichGirl, cw:Symbol_DecorativeStars_RichGirl, cw:Symbol_ManicuredDisplay_RichGirl, cw:Symbol_AudioCredit_RichGirl .
+
+cw:Archetype_PinkLuxuryCar a owl:NamedIndividual, cw:SecularCommodity ;
+    rdfs:label "Pink Mercedes-Benz-style luxury vehicle"@en ;
+    rdfs:comment "Visible star emblem and G-Class-like shape; desired luxury commodity in an explicitly wealth-oriented manifestation context."@en .
+
+cw:Archetype_USDollarCash a owl:NamedIndividual, cw:SecularCommodity ;
+    rdfs:label "US 100-dollar banknote imagery"@en ;
+    rdfs:comment "Financial-asset motif, visibly 100-dollar-style notes; authenticity and total value not asserted."@en .
+
+cw:Strategy_RichGirlEra_IG a owl:NamedIndividual, cw:SymbolicEnchantment ;
+    rdfs:label "Material goods reframed as collective manifestation imagery"@en ;
+    rdfs:comment "Inferred from explicit manifesting text, material wealth imagery, gift presentation and sparkles. No independently demonstrated ritual efficacy; the pendant is not established as a consecrated object."@en .
+
+cw:Pressure_RichGirlEra_IG a owl:NamedIndividual, cw:MundanePressure ;
+    rdfs:label "Desire for material wealth and a rich lifestyle"@en ;
+    rdfs:comment "Inferred from Rich Girl Era, cash and luxury vehicle; no evidence of actual financial hardship, gender identity or wealth level."@en .
+
+cw:Affect_RichGirlEra_IG a owl:NamedIndividual, cw:AffectiveOutcome ;
+    rdfs:label "Aspirational confidence and collective encouragement"@en ;
+    rdfs:comment "Intended affect inferred from first-person manifestation and invitation to manifest together; no observed emotional result."@en .
+
+cw:Symbol_ManifestingMyRichGirlEra a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "Manifesting my rich girl era"@en ;
+    rdfs:comment "Exact readable verbal overlay, with sparkles separately represented."@en ;
+    cw:hasTextContent "Manifesting my rich girl era"^^xsd:string .
+
+cw:Symbol_ManifestOurRichGirlEraTogether a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "Let’s #manifest our Rich Girl Era together Sis!"@en ;
+    rdfs:comment "Caption invitation with performative manifestation wording; audience participation is invited but not observed."@en ;
+    cw:hasTextContent "Let’s #manifest our Rich Girl Era together Sis!"^^xsd:string .
+
+cw:Symbol_SparklesEmoji_RichGirl a owl:NamedIndividual, cw:Emoji ;
+    rdfs:label "✨" ;
+    rdfs:comment "Sparkles at the end of the image affirmation; other decorative stars are visual markers."@en .
+
+cw:Symbol_PinkLuxuryAesthetic a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Pink luxury aesthetic"@en ;
+    rdfs:comment "Pink vehicle, manicure, bow and roses visually coordinate the aspirational composition."@en .
+
+cw:Symbol_GiftBow_RichGirl a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Oversized pink gift bow"@en ;
+    rdfs:comment "Gift-like presentation on vehicle hood suggests imagined acquisition."@en .
+
+cw:Symbol_RoseBouquet_RichGirl a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Bouquet of pink and red roses"@en ;
+    rdfs:comment "Flowers on the hood complement the gift and luxury imagery; no separate romantic wish inferred."@en .
+
+cw:Symbol_FannedBanknotes_RichGirl a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Fan of 100-dollar-style banknotes"@en ;
+    rdfs:comment "Conspicuous abundance and financial aspiration motif, distinct from the cash archetype."@en .
+
+cw:Symbol_YellowPendant_RichGirl a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Pointed yellow stone-like pendant on a chain"@en ;
+    rdfs:comment "Foreground object deliberately presented beside cash; crystal-like appearance may support a manifestation aesthetic but material, ritual function and powers are not verified."@en .
+
+cw:Symbol_DecorativeStars_RichGirl a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Pink and gold sparkle graphics"@en ;
+    rdfs:comment "Scattered four-point star shapes around vehicle and text, distinct from the textual sparkle emoji."@en .
+
+cw:Symbol_ManicuredDisplay_RichGirl a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Hands displaying wealth-associated objects"@en ;
+    rdfs:comment "Manicured hands foreground the pendant and banknotes; this is a depicted pose, not an additional observed account action."@en .
+
+cw:Symbol_AudioCredit_RichGirl a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Bandplay · ALL I KNOW"@en ;
+    rdfs:comment "Displayed soundtrack attribution; audio itself not accessible, so no lyrics, beat, mood or thematic connection is asserted."@en .
+
+
+############################################################
+# Case 5 — Xiaoman rabbits bringing August good fortune
+############################################################
+
+cw:Case_XiaomanRabbit_Weibo a owl:NamedIndividual, cw:CyberRitualCase ;
+    rdfs:label "Xiaoman rabbits bringing August good fortune"@en ;
+    rdfs:comment "Caption: 柿柿皆如愿，小满兔8月携满满好运前来，接不接？ #这是玄学# 长春小满超话"@zh, "Observed source: 4e9ac953272c0220f0e87a7f76573363.webp. Displayed date/time: 26-8-1 02:30 (2026-08-01 as displayed, timezone unspecified); published in Jilin. 10 reposts, 31 comments, 107 likes. Super-topic: 长春小满超话; community-level counts 1864 posts and 1278 followers (not engagement of this post). Account shows verification and host badge; original URL could not be retrieved. No comment text available."@en ;
+    cw:hasSourceURL "https://weibo.com/2026873597/5327020998263428"^^xsd:anyURI ;
+    cw:circulatesOn cw:Platform_Weibo ;
+    cw:hasPerformativeAction cw:Posting_XiaomanRabbit_Weibo ;
+    cw:employsSignifier cw:Signifier_XiaomanRabbit_Weibo ;
+    cw:transformedVia cw:Strategy_XiaomanRabbit_Weibo ;
+    cw:triggeredBy cw:Pressure_XiaomanRabbit_Weibo ;
+    cw:resolvesIntoAffect cw:Affect_XiaomanRabbit_Weibo .
+
+cw:Platform_Weibo a owl:NamedIndividual, cw:Platform ;
+    rdfs:label "Weibo (Sina Weibo)"@en .
+
+cw:Subject_XiaomanRabbit_Weibo a owl:NamedIndividual, cw:Subject ;
+    rdfs:label "长春小满"@zh ;
+    rdfs:comment "Displayed posting account only; personal identity and beliefs are not asserted."@en .
+
+cw:Posting_XiaomanRabbit_Weibo a owl:NamedIndividual, cw:PostingAction ;
+    rdfs:label "Posting an auspicious animal illustration and inviting readers to receive good fortune"@en ;
+    cw:performedBy cw:Subject_XiaomanRabbit_Weibo .
+
+cw:Signifier_XiaomanRabbit_Weibo a owl:NamedIndividual, cw:ImageSignifier ;
+    rdfs:label "Illustrated rabbits and auspicious persimmons"@en ;
+    rdfs:comment "Illustration shows 13 visible cartoon rabbits, white/cream with pink inner ears, rosy cheeks, smiles or winks; several hold ripe orange persimmons, one holds a small orange item, one wears a yellow flower decoration, and rabbits sit among branches or near a wooden ladder. A large brown persimmon tree, many hanging fruits with green calyxes, scattered leaves and warm golden-orange background create an abundant harvest-like scene. Some rabbits have floral or bow-like ear decorations. No text overlay or religious deity in the illustration. The count 13 is descriptive, not a numerological interpretation."@en ;
+    cw:remediates cw:Archetype_XiaomanRabbit, cw:Archetype_AuspiciousPersimmon ;
+    cw:containsSymbol cw:Symbol_PersimmonWishFormula, cw:Symbol_AugustGoodLuckInvitation, cw:Symbol_CuteRabbitExpressions, cw:Symbol_AbundantPersimmons, cw:Symbol_RabbitFruitOffering, cw:Symbol_GoldenHarvestPalette, cw:Symbol_RabbitCommunityAndLadder .
+
+cw:Archetype_XiaomanRabbit a owl:NamedIndividual, cw:Animal ;
+    rdfs:label "Xiaoman rabbit motif"@en ;
+    rdfs:comment "Caption calls the rabbits 小满兔; the cute animal figures are explicitly framed as carriers of August good fortune."@en .
+
+cw:Archetype_AuspiciousPersimmon a owl:NamedIndividual, cw:TraditionalArchetype ;
+    rdfs:label "Auspicious persimmon wordplay motif"@en ;
+    rdfs:comment "Traditional auspicious cultural symbol as a conceptual source, not a deity: 柿 (persimmon) echoes 事 (affairs) in 柿柿皆如愿. The depicted fruits activate this motif."@en .
+
+cw:Strategy_XiaomanRabbit_Weibo a owl:NamedIndividual, cw:SymbolicEnchantment ;
+    rdfs:label "Cute animals and persimmons framed as carriers of luck"@en ;
+    rdfs:comment "Inferred from the caption explicitly assigning good luck to the rabbits and punning on desired outcomes. Cuteness and homophony rather than explicit sacred iconography drive the transformation."@en .
+
+cw:Pressure_XiaomanRabbit_Weibo a owl:NamedIndividual, cw:SecularPressure ;
+    rdfs:label "Unspecified desire for favorable outcomes in August"@en ;
+    rdfs:comment "The caption promises general luck and wishes coming true. No specific everyday difficulty or deep existential anxiety is identified; pressure remains at parent class."@en .
+
+cw:Affect_XiaomanRabbit_Weibo a owl:NamedIndividual, cw:AffectiveOutcome ;
+    rdfs:label "Hopeful reassurance and playful anticipation of good fortune"@en ;
+    rdfs:comment "Intended affect inferred from auspicious greeting, cute imagery and invitation to receive luck; no actual response or emotional change observed."@en .
+
+cw:Symbol_PersimmonWishFormula a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "柿柿皆如愿"@zh ;
+    rdfs:comment "Formulaic pun on 事事皆如愿: may all things go as wished."@en ;
+    cw:hasTextContent "柿柿皆如愿"^^xsd:string .
+
+cw:Symbol_AugustGoodLuckInvitation a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "小满兔8月携满满好运前来，接不接？"@zh ;
+    rdfs:comment "Visible caption invites readers to receive August good fortune; a claiming prompt, not evidence of actual claiming comments."@en ;
+    cw:hasTextContent "小满兔8月携满满好运前来，接不接？"^^xsd:string .
+
+cw:Symbol_CuteRabbitExpressions a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Smiling and winking cartoon rabbits"@en ;
+    rdfs:comment "Repeated cheerful expressions, rosy cheeks and soft round shapes contribute to the affective atmosphere."@en .
+
+cw:Symbol_AbundantPersimmons a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Numerous orange persimmons"@en ;
+    rdfs:comment "Fruit held by rabbits and hanging from branches visually reinforces the auspicious 柿/事 pun and abundance."@en .
+
+cw:Symbol_RabbitFruitOffering a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Rabbits holding persimmons"@en ;
+    rdfs:comment "Depicted presentation of fruit aligns with caption framing rabbits as good-luck bearers."@en .
+
+cw:Symbol_GoldenHarvestPalette a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Golden-orange harvest-like palette"@en ;
+    rdfs:comment "Warm background, ripe orange fruits and scattered leaves create an abundant, cheerful setting; August is text-grounded, not a season inferred from the illustration."@en .
+
+cw:Symbol_RabbitCommunityAndLadder a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Group of rabbits and wooden ladder"@en ;
+    rdfs:comment "Thirteen visible rabbits share the fruit-laden tree; ladder and branches organize the collective scene. No specific symbolic meaning of the number or ladder is asserted."@en .
+
+
+############################################################
+# Case 6 — Moon Elder red-thread love blessing
+############################################################
+
+cw:Case_MoonElderLove_XHS a owl:NamedIndividual, cw:CyberRitualCase ;
+    rdfs:label "Moon Elder red-thread love blessing"@en ;
+    rdfs:comment """Visible caption: 一线牵起两颗心，
+一缘相逢，便是天意。
+愿所念皆有回应，
+所遇皆是良人。"""@zh, "Observed source: 7eceb35d32dd19bc8344aaea2101bc0a.webp. 251 likes, 55 favorites, 15 comments. Caption continues below visible area; date and hashtags not visible. 2026 appears in the poster design, not as verified publication date. Original URL could not be retrieved; no unseen caption or comments asserted."@en ;
+    cw:hasSourceURL "https://xhslink.com/o/31DslFmAK1t"^^xsd:anyURI ;
+    cw:circulatesOn cw:Platform_Xiaohongshu ;
+    cw:hasPerformativeAction cw:Posting_MoonElderLove_XHS ;
+    cw:employsSignifier cw:Signifier_MoonElderLove_XHS ;
+    cw:transformedVia cw:Strategy_MoonElderLove_XHS ;
+    cw:triggeredBy cw:Pressure_MoonElderLove_XHS ;
+    cw:resolvesIntoAffect cw:Affect_MoonElderLove_XHS .
+
+cw:Subject_MoonElderLove_XHS a owl:NamedIndividual, cw:Subject ;
+    rdfs:label "无事小神仙 rnj"@zh ;
+    rdfs:comment "Displayed posting account only; personal identity and beliefs are not asserted."@en .
+
+cw:Posting_MoonElderLove_XHS a owl:NamedIndividual, cw:PostingAction ;
+    rdfs:label "Posting a Yue Lao digital blessing for romantic affinity"@en ;
+    cw:performedBy cw:Subject_MoonElderLove_XHS .
+
+cw:Signifier_MoonElderLove_XHS a owl:NamedIndividual, cw:ImageSignifier ;
+    rdfs:label "Pink bilingual Moon Elder blessing poster"@en ;
+    rdfs:comment "Vertical pale-pink poster with red/pink line art and muted gold typography; central bearded elderly figure in ornate traditional robe and headwear, holding a staff with hanging 月老 tag and a long looping red thread. Flowing ribbons, auspicious cloud patterns, two birds, flowering branches, petal motifs, intertwined hearts, small hanging ornaments, tassels and red seal-like stamps. Gold circular four-point-star medallions and a 2026 良缘天成 badge. Large headline Love Brings Us Together; top-left MOON ELDER and May love find you, always.; A STORY ABOUT THE RED THREAD; vertical 月老賜緣; repeated 緣 characters; right-side Destined by fate United by love and May you find the one, and never let go.; left-side May the red hearts. plus a small English good-fortune-in-love line (spacing/lettering unclear); lower In the Name of Love, 良缘·天定, DESIGNED IN CHINA, and miniature footer logos, motifs and text. Small seal inscriptions and tiny footer text cannot be reliably transcribed. No actual sacred ritual performance is visible."@en ;
+    cw:remediates cw:Archetype_MoonElder, cw:Archetype_RedThreadOfFate ;
+    cw:containsSymbol cw:Symbol_LoveBringsUsTogether, cw:Symbol_MayLoveFindYou, cw:Symbol_GoodMatchNaturallyMade, cw:Symbol_MoonElderBestowsFate, cw:Symbol_DestinedUnitedByLove, cw:Symbol_MayYouFindTheOne, cw:Symbol_MayTheRedHearts, cw:Symbol_GoodMatchHeavenDetermined, cw:Symbol_MoonElderCaptionBlessing, cw:Symbol_MoonElderIconography, cw:Symbol_LoopingRedThread, cw:Symbol_LinkedHearts_MoonElder, cw:Symbol_PairedBirds_MoonElder, cw:Symbol_Blossoms_MoonElder, cw:Symbol_AuspiciousCloudsRibbons_MoonElder, cw:Symbol_FateSeals_MoonElder, cw:Symbol_PinkGoldPoster_MoonElder .
+
+cw:Archetype_MoonElder a owl:NamedIndividual, cw:TraditionalArchetype ;
+    rdfs:label "Yue Lao (Moon Elder / 月老)"@en ;
+    rdfs:comment "Explicitly named in poster; traditional Chinese matchmaking figure associated with predestined relationships and the red thread."@en .
+
+cw:Archetype_RedThreadOfFate a owl:NamedIndividual, cw:TraditionalArchetype ;
+    rdfs:label "Red thread of fate"@en ;
+    rdfs:comment "Traditional cultural concept explicitly named A STORY ABOUT THE RED THREAD and depicted as a thread connecting or symbolizing destined lovers. This conceptual archetype is separate from the visual marker."@en .
+
+cw:Strategy_MoonElderLove_XHS a owl:NamedIndividual, cw:DigitalTransposition ;
+    rdfs:label "Traditional matchmaking icon adapted into a digital blessing poster"@en ;
+    rdfs:comment "Inferred from preservation of recognizable Yue Lao figure, red thread and fate-based blessing in a contemporary bilingual layout. No comparative evidence of intensification sufficient for SacredAmplification; pink typography alone does not establish SacredHybridization."@en .
+
+cw:Pressure_MoonElderLove_XHS a owl:NamedIndividual, cw:MundanePressure ;
+    rdfs:label "Desire for reciprocated love and a suitable partner"@en ;
+    rdfs:comment "Inferred from caption and poster wishes for a good match and lasting love; no evidence of a current breakup, loneliness or profound emotional instability."@en .
+
+cw:Affect_MoonElderLove_XHS a owl:NamedIndividual, cw:AffectiveOutcome ;
+    rdfs:label "Romantic hope and reassurance about finding a compatible partner"@en ;
+    rdfs:comment "Intended affect inferred from fate-based blessings and hope of reciprocation; no evidence of a real relationship outcome."@en .
+
+cw:Symbol_LoveBringsUsTogether a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "Love Brings Us Together"@en ;
+    rdfs:comment "Main English declarative title used as a love-affirmation formula."@en ;
+    cw:hasTextContent "Love Brings Us Together"^^xsd:string .
+
+cw:Symbol_MayLoveFindYou a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "May love find you, always."@en ;
+    rdfs:comment "Top-left English blessing."@en ;
+    cw:hasTextContent "May love find you, always."^^xsd:string .
+
+cw:Symbol_GoodMatchNaturallyMade a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "良缘天成"@zh ;
+    rdfs:comment "Chinese blessing visible in 2026 circular badge and footer."@en ;
+    cw:hasTextContent "良缘天成"^^xsd:string .
+
+cw:Symbol_MoonElderBestowsFate a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "月老賜緣"@zh ;
+    rdfs:comment "Vertical traditional-character inscription invoking Yue Lao’s matchmaking blessing."@en ;
+    cw:hasTextContent "月老賜緣"^^xsd:string .
+
+cw:Symbol_DestinedUnitedByLove a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "Destined by fate United by love"@en ;
+    rdfs:comment "Right-side English formula; line division normalized."@en ;
+    cw:hasTextContent "Destined by fate United by love"^^xsd:string .
+
+cw:Symbol_MayYouFindTheOne a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "May you find the one, and never let go."@en ;
+    rdfs:comment "Right-side smaller English blessing."@en ;
+    cw:hasTextContent "May you find the one, and never let go."^^xsd:string .
+
+cw:Symbol_MayTheRedHearts a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "May the red hearts."@en ;
+    rdfs:comment "Visible left-side English phrase preserved as written, despite unusual grammar."@en ;
+    cw:hasTextContent "May the red hearts."^^xsd:string .
+
+cw:Symbol_GoodMatchHeavenDetermined a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "良缘·天定"@zh ;
+    rdfs:comment "Lower-right Chinese fate-based blessing."@en ;
+    cw:hasTextContent "良缘·天定"^^xsd:string .
+
+cw:Symbol_MoonElderCaptionBlessing a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label """一线牵起两颗心，
+一缘相逢，便是天意。
+愿所念皆有回应，
+所遇皆是良人。"""@zh ;
+    rdfs:comment "Visible four-line caption, treating the poem as one coherent blessing; additional lines are occluded."@en ;
+    cw:hasTextContent """一线牵起两颗心，
+一缘相逢，便是天意。
+愿所念皆有回应，
+所遇皆是良人。"""^^xsd:string .
+
+cw:Symbol_MoonElderIconography a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Traditional Moon Elder iconography"@en ;
+    rdfs:comment "Long beard, elaborate headdress, patterned robes and staff with 月老 tag render the named traditional figure recognizable."@en .
+
+cw:Symbol_LoopingRedThread a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Looping red thread of fate"@en ;
+    rdfs:comment "Long thread held by Yue Lao winds across the scene, with knot and hanging tassels; visual marker distinct from conceptual archetype."@en .
+
+cw:Symbol_LinkedHearts_MoonElder a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Intertwined heart motifs"@en ;
+    rdfs:comment "Paired heart outline above the figure and small heart emblems visualize romantic connection."@en .
+
+cw:Symbol_PairedBirds_MoonElder a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Two flying birds"@en ;
+    rdfs:comment "Two birds near blossoming branches reinforce paired imagery; species and specific legend not asserted."@en .
+
+cw:Symbol_Blossoms_MoonElder a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Flowering branches and petals"@en ;
+    rdfs:comment "Pink floral ornament surrounds figure and thread, adding a romantic blessing atmosphere."@en .
+
+cw:Symbol_AuspiciousCloudsRibbons_MoonElder a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Auspicious clouds and flowing ribbons"@en ;
+    rdfs:comment "Traditional cloud motifs, flowing fabric and soft background ornament preserve auspicious visual idiom."@en .
+
+cw:Symbol_FateSeals_MoonElder a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Fate characters and red seal motifs"@en ;
+    rdfs:comment "Repeated 緣 and red stamp-like blocks emphasize affinity and fate; illegible seal texts are not invented."@en .
+
+cw:Symbol_PinkGoldPoster_MoonElder a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Pink-and-gold bilingual blessing design"@en ;
+    rdfs:comment "Pale-pink ground, gold outlined headline, star medallions and 2026 badge recast traditional imagery in contemporary poster design."@en .
+
+
+############################################################
+# Case 7 — Prayer for grandfather’s recovery
+############################################################
+
+cw:Case_GrandfatherHealth_XHS a owl:NamedIndividual, cw:CyberRitualCase ;
+    rdfs:label "Prayer for grandfather’s recovery"@en ;
+    rdfs:comment "Title: 祈福"@zh, "Caption: 小红书玄学，保佑我的爷爷病情好转，顺利渡过难关，早日康复！！！"@zh, "Observed source: grandpaHealth.webp. First of three images (1/3); 73 likes, 2 favorites, 24 comments. Remaining two images, publication date, hashtags and comments not accessible. Original URL could not be retrieved. The grandfather is the stated beneficiary, not an observed ritual performer. No diagnosis or medical outcome is supplied."@en ;
+    cw:hasSourceURL "https://xhslink.com/o/2RqHniCDAF6"^^xsd:anyURI ;
+    cw:circulatesOn cw:Platform_Xiaohongshu ;
+    cw:hasPerformativeAction cw:Posting_GrandfatherHealth_XHS ;
+    cw:employsSignifier cw:Signifier_GrandfatherHealth_XHS ;
+    cw:transformedVia cw:Strategy_GrandfatherHealth_XHS ;
+    cw:triggeredBy cw:Pressure_GrandfatherHealth_XHS ;
+    cw:resolvesIntoAffect cw:Affect_GrandfatherHealth_XHS .
+
+cw:Subject_GrandfatherHealth_XHS a owl:NamedIndividual, cw:Subject ;
+    rdfs:label "momo"@en ;
+    rdfs:comment "Displayed posting account only; personal identity and beliefs are not asserted."@en .
+
+cw:Posting_GrandfatherHealth_XHS a owl:NamedIndividual, cw:PostingAction ;
+    rdfs:label "Posting a protective health image and prayer for grandfather’s recovery"@en ;
+    cw:performedBy cw:Subject_GrandfatherHealth_XHS .
+
+cw:Signifier_GrandfatherHealth_XHS a owl:NamedIndividual, cw:ImageSignifier ;
+    rdfs:label "Traditional-style health blessing and talisman graphic"@en ;
+    rdfs:comment "Vertical beige fibrous aged-paper-like background. Large red circular cosmological/Bagua-style diagram: repeated broken and unbroken line motifs around the outer circumference, radial bands of small red Chinese characters and inner groups of trigram-like lines surrounding black calligraphy 百病退散. Beneath it, vertical black 平安健康; lower red talisman-like calligraphic glyph with curving strokes and a vertical ladder-like line, followed by square red seal. Exact diagram tradition, full small-character inscriptions, talisman school, deity and seal wording are not established from the screenshot."@en ;
+    cw:remediates cw:Archetype_BaguaProtectiveDiagram, cw:Archetype_HealthProtectionTalisman ;
+    cw:containsSymbol cw:Symbol_AllIllnessesDisperse, cw:Symbol_PeaceAndHealth, cw:Symbol_GrandfatherRecoveryPrayer, cw:Symbol_CircularBaguaDiagram, cw:Symbol_RadialChineseInscriptions, cw:Symbol_RedTalismanGlyph, cw:Symbol_RedSquareSeal_Health, cw:Symbol_AgedPaperRedInk_Health .
+
+cw:Archetype_BaguaProtectiveDiagram a owl:NamedIndividual, cw:TraditionalArchetype ;
+    rdfs:label "Bagua-style protective cosmological diagram"@en ;
+    rdfs:comment "Traditional Chinese cosmological line-symbol template, recognizable at a broad iconographic level; exact arrangement and ritual lineage are not verified."@en .
+
+cw:Archetype_HealthProtectionTalisman a owl:NamedIndividual, cw:TraditionalArchetype ;
+    rdfs:label "Traditional Chinese health-protection talisman motif"@en ;
+    rdfs:comment "Traditional protective symbol template represented by red talismanic graphic and health blessing wording; no specific deity, ritual lineage or authentic consecration asserted."@en .
+
+cw:Strategy_GrandfatherHealth_XHS a owl:NamedIndividual, cw:DigitalTransposition ;
+    rdfs:label "Traditional protective diagram and talisman presented as digital health prayer"@en ;
+    rdfs:comment "Inferred from preservation of traditional line symbols, red talismanic strokes, seal and calligraphy in a social-media image. No direct comparison supports amplification or hybridization."@en .
+
+cw:Pressure_GrandfatherHealth_XHS a owl:NamedIndividual, cw:ExistentialPressure ;
+    rdfs:label "Concern about grandfather’s illness and recovery"@en ;
+    rdfs:comment "Explicitly supported by caption asking for illness to improve, safe passage through difficulty and early recovery. Health-related anxiety matches ExistentialPressure; no diagnosis, prognosis or inferred severity beyond stated difficulty."@en .
+
+cw:Affect_GrandfatherHealth_XHS a owl:NamedIndividual, cw:AffectiveOutcome ;
+    rdfs:label "Hope and emotional reassurance during a family health difficulty"@en ;
+    rdfs:comment "Intended affect inferred from prayer for protection and recovery. No medical efficacy, actual recovery or observed emotional state asserted."@en .
+
+cw:Symbol_AllIllnessesDisperse a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "百病退散"@zh ;
+    rdfs:comment "Central apotropaic health formula; literally wishing all illnesses to disperse."@en ;
+    cw:hasTextContent "百病退散"^^xsd:string .
+
+cw:Symbol_PeaceAndHealth a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "平安健康"@zh ;
+    rdfs:comment "Vertical blessing wishing safety and health."@en ;
+    cw:hasTextContent "平安健康"^^xsd:string .
+
+cw:Symbol_GrandfatherRecoveryPrayer a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "保佑我的爷爷病情好转，顺利渡过难关，早日康复！！！"@zh ;
+    rdfs:comment "Formulaic prayer portion of caption, with stated beneficiary and recovery wish. Opening 小红书玄学 is preserved in the full caption but not treated as mantra."@en ;
+    cw:hasTextContent "保佑我的爷爷病情好转，顺利渡过难关，早日康复！！！"^^xsd:string .
+
+cw:Symbol_CircularBaguaDiagram a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Circular Bagua-style line diagram"@en ;
+    rdfs:comment "Red outer rings of broken/unbroken line groupings and inner trigram-like markings form a traditional protective visual frame around the central health formula."@en .
+
+cw:Symbol_RadialChineseInscriptions a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Radial red Chinese inscriptions"@en ;
+    rdfs:comment "Concentric/radial small characters within diagram; individual text not reliably transcribed."@en .
+
+cw:Symbol_RedTalismanGlyph a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Red talisman-like calligraphic glyph"@en ;
+    rdfs:comment "Lower red graphic with curving and intersecting strokes and ladder-like vertical element; specific talisman meaning not verified."@en .
+
+cw:Symbol_RedSquareSeal_Health a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Square red seal"@en ;
+    rdfs:comment "Seal-like block at bottom; inscription illegible, no claimed official or religious authority."@en .
+
+cw:Symbol_AgedPaperRedInk_Health a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Aged-paper and red-ink aesthetic"@en ;
+    rdfs:comment "Beige fibrous texture with red diagram and black calligraphy evokes traditional protective documents; no material authenticity claimed."@en .
+
+
+# Cases 8–10: supplied screenshots; URLs for 8–9 inaccessible; case 10 URL absent.
+# Case 8 is a provisional boundary case, with no asserted triggering pressure or mantra.
+# Case 9 strategy and media modality uncertainty documented in annotations.
+
+############################################################
+# Case 8 — Instagram: Buddha ethical reflection (boundary case)
+############################################################
+
+cw:Case_BuddhaLove_IG a owl:NamedIndividual, cw:CyberRitualCase ;
+    rdfs:label "Buddha ethical reflection — love without seeking reward"@en ;
+    cw:hasSourceURL "https://www.instagram.com/p/Dd5xudFisVx/?evlk=eDN5c2ZqN2ZjZXhz"^^xsd:anyURI ;
+    cw:circulatesOn cw:Platform_Instagram ;
+    cw:hasPerformativeAction cw:Posting_BuddhaLove_IG ;
+    cw:employsSignifier cw:Signifier_BuddhaLove_IG ;
+    cw:transformedVia cw:Strategy_BuddhaLove_IG ;
+    cw:resolvesIntoAffect cw:Affect_BuddhaLove_IG ;
+    rdfs:comment "Observed source: BuddhaCore.webp. Original URL could not be retrieved. Platform displays AI content. Visible engagement: 118K likes, 106 comments, 10.8K reposts (displayed abbreviations); share count not shown. Audio thumbnail reads Golden Brown; actual audio not accessible. No date, full caption, comments or playback sequence available. Boundary case retained for comparison as requested: religious inspirational sharing is observable, but a specific wish, petition or claiming ritual is not. CyberRitualCase membership is a provisional analytical inclusion, not proof of a wishing ritual."@en ;
+    rdfs:comment "Visible caption (truncated by interface): Siddhartha Gautama, known as the Buddha (c. 5th–4th century BCE), was a spiritual teacher ..."@en ;
+    rdfs:comment "Image quotation: “Do things from love, not for love.” – Buddha. The attribution is displayed by the post and is not independently authenticated."@en .
+
+cw:Subject_BuddhaLove_IG a owl:NamedIndividual, cw:Subject ;
+    rdfs:label "_wordsofstillness_"@en ;
+    rdfs:comment "Displayed posting account; no inference about the account holder’s personal religious belief or identity."@en .
+
+cw:Posting_BuddhaLove_IG a owl:NamedIndividual, cw:PostingAction ;
+    rdfs:label "Publishing Buddha ethical reflection — love without seeking reward"@en ;
+    cw:performedBy cw:Subject_BuddhaLove_IG ;
+    rdfs:comment "Observed primary post. Counts of comments or shares do not establish the identity or ritual actions of individual commenters."@en .
+
+cw:Signifier_BuddhaLove_IG a owl:NamedIndividual, cw:RemediatedSignifier ;
+    rdfs:label "Buddha illustration with ethical quotation"@en ;
+    cw:remediates cw:Archetype_BuddhaEthicalReflection ;
+    cw:containsSymbol cw:Symbol_BuddhaHalo_Love, cw:Symbol_BuddhaRobes_Love, cw:Symbol_BuddhaBowl_Love, cw:Symbol_BuddhaOfferingGesture_Love, cw:Symbol_KneelingJoinedPalms_Love, cw:Symbol_SwordOnGround_Love, cw:Symbol_TranquilLandscape_Love ;
+    rdfs:comment "Visible horizontal illustrated panel within a black social-media viewport. White header with black serif quotation and right-aligned Buddha attribution. A barefoot standing figure identified by the post as Buddha wears orange/saffron robes, dark topknot and luminous yellow-green circular halo; one hand extends palm outward/upward toward a kneeling bare-chested figure wearing blue drapery, reddish head covering and beads, with joined palms. A sword lies on the ground near the kneeling figure; another partly obscured figure appears behind the tree at right. Wooded landscape, grass, distant water or valley, mountains and pale clouded sky. No specific narrative episode or identities of other figures are asserted. Primary media subtype uncertain: a still panel is visible but underlying video or image format cannot be confirmed."@en .
+
+cw:Archetype_BuddhaEthicalReflection a owl:NamedIndividual, cw:TraditionalArchetype ;
+    rdfs:label "Siddhartha Gautama / Buddha"@en ;
+    rdfs:comment "Traditional religious figure identified by caption and quotation attribution; the historical authorship of the quotation is not established."@en .
+
+cw:Strategy_BuddhaLove_IG a owl:NamedIndividual, cw:DigitalTransposition ;
+    rdfs:label "Buddhist iconography adapted to a social-media ethical quotation"@en ;
+    rdfs:comment "Inferred from recognizable robe, halo, bowl and devotional gesture preserved in digital illustration, juxtaposed with an ethical aphorism. The AI-content label does not prove which features were generated or added. The halo is conventional iconography; no independent evidence of intensified sacredness relative to the source."@en .
+
+cw:Affect_BuddhaLove_IG a owl:NamedIndividual, cw:AffectiveOutcome ;
+    rdfs:label "Compassionate reflection and non-transactional love"@en ;
+    rdfs:comment "Possible intended affect inferred from the ethical quotation; not a measured emotional result. No specific desire, interpersonal difficulty or pressure is established."@en .
+
+cw:Symbol_BuddhaHalo_Love a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Luminous circular halo"@en ;
+    rdfs:comment "Yellow-green radiance around Buddha’s head; visible conventional sacred marker."@en .
+
+cw:Symbol_BuddhaRobes_Love a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Saffron robes and monastic iconography"@en ;
+    rdfs:comment "Orange draped robes, bare feet and dark topknot identify the sacred figure in context."@en .
+
+cw:Symbol_BuddhaBowl_Love a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Dark monastic bowl"@en ;
+    rdfs:comment "Dark bowl held by Buddha in the hand close to his body."@en .
+
+cw:Symbol_BuddhaOfferingGesture_Love a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Extended open hand"@en ;
+    rdfs:comment "Buddha extends an open hand toward the kneeling figure; may evoke compassion or reassurance, exact mudra not identified."@en .
+
+cw:Symbol_KneelingJoinedPalms_Love a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Kneeling figure with joined palms"@en ;
+    rdfs:comment "Kneeling posture, prayer-like joined palms and bead necklace evoke reverence or supplication; no specific individual or story identified."@en .
+
+cw:Symbol_SwordOnGround_Love a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Sword laid on the ground"@en ;
+    rdfs:comment "Sword visible beside the kneeling person; possible contrast to the compassionate encounter, but no narrative episode or intention is verified."@en .
+
+cw:Symbol_TranquilLandscape_Love a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Tranquil natural setting"@en ;
+    rdfs:comment "Trees, distant mountains, green landscape and pale sky frame the contemplative scene."@en .
+
+
+############################################################
+# Case 9 — Instagram: Green Tara devotional prayer
+############################################################
+
+cw:Case_GreenTara_IG a owl:NamedIndividual, cw:CyberRitualCase ;
+    rdfs:label "Green Tara — compassion, wisdom and awakening prayer"@en ;
+    cw:hasSourceURL "https://www.instagram.com/p/DaiKtLrEve2/?stkn=MTY3NGp1dHl2cnp5dg=="^^xsd:anyURI ;
+    cw:circulatesOn cw:Platform_Instagram ;
+    cw:hasPerformativeAction cw:Posting_GreenTara_IG ;
+    cw:employsSignifier cw:Signifier_GreenTara_IG ;
+    cw:transformedVia cw:Strategy_GreenTara_IG ;
+    cw:triggeredBy cw:Pressure_GreenTara_IG ;
+    cw:resolvesIntoAffect cw:Affect_GreenTara_IG ;
+    rdfs:comment "Observed source: BuddhaWish.webp. Original URL could not be retrieved. Instagram interface visible inside a WeChat return context; platform is Instagram, not WeChat. Displayed engagement: 3,414 likes, 333 comments, 18 reposts, 43 shares/sends; bookmark count not visible. A speaker control and cropped music credit are visible (readable portion: Evan Call · Time Flows Ev...); sound and complete credit unavailable. No date, comments or full playback available. No AI-content label visible in supplied crop; production method unknown."@en ;
+    rdfs:comment """Visible caption: 🪷In stillness, I bow to Green Tara—the embodiment of fearless compassion and swift wisdom. 💚
+
+May every prayer become kindness, every challenge become a lesson, and every step lead closer to awakening. May my heart remain open, my mind remain clear, and my actions bring peace to all beings."""@en .
+
+cw:Subject_GreenTara_IG a owl:NamedIndividual, cw:Subject ;
+    rdfs:label "yeshedawastudio"@en ;
+    rdfs:comment "Displayed posting account; no inference about the account holder’s personal religious belief or identity."@en .
+
+cw:Posting_GreenTara_IG a owl:NamedIndividual, cw:PostingAction ;
+    rdfs:label "Publishing Green Tara — compassion, wisdom and awakening prayer"@en ;
+    cw:performedBy cw:Subject_GreenTara_IG ;
+    rdfs:comment "Observed primary post. Counts of comments or shares do not establish the identity or ritual actions of individual commenters."@en .
+
+cw:Signifier_GreenTara_IG a owl:NamedIndividual, cw:RemediatedSignifier ;
+    rdfs:label "Radiant Green Tara devotional statue-like media"@en ;
+    cw:remediates cw:Archetype_GreenTara ;
+    cw:containsSymbol cw:Symbol_GreenTaraDevotionalInvocation, cw:Symbol_GreenTaraPrayerKindness, cw:Symbol_GreenTaraPrayerPeace, cw:Symbol_LotusEmoji_GreenTara, cw:Symbol_GreenHeartEmoji_GreenTara, cw:Symbol_GreenBody_Tara, cw:Symbol_GoldenAureole_Tara, cw:Symbol_GoldenLight_Tara, cw:Symbol_BlueLotuses_Tara, cw:Symbol_JeweledCrown_Tara, cw:Symbol_GoldOrnaments_Tara, cw:Symbol_LoweredPalm_Tara, cw:Symbol_RaisedHand_Tara, cw:Symbol_SeatedPose_Tara, cw:Symbol_LotusThrone_Tara, cw:Symbol_MusicCredit_Tara ;
+    rdfs:comment "Central green-skinned figure with calm face, dark hair, red lips and a small red forehead mark, elaborate gold crown with multicolored jewel-like insets, large circular earrings, layered necklaces, flower-like garlands, armlets, bracelets and anklets. Intricate patterned golden garments; one leg folded across the seat and the other extended down onto a smaller lotus support. Figure’s right hand (viewer left) extended downward with open palm; left hand (viewer right) raised near chest, thumb and finger close together. Two blue lotus-like flowers on ornate gold stems flank the figure. Large golden engraved circular backplate with pointed crest and scrolling patterns, warm top-down light beam and dark background. Multiple tiers of lotus-petal throne and rectangular ornate gold base with colored jewel-like inlays. A speaker icon and music credit are UI cues; underlying static image or video subtype and actual sound cannot be determined. Statue material, gemstone authenticity and production method are not established."@en .
+
+cw:Archetype_GreenTara a owl:NamedIndividual, cw:TraditionalArchetype ;
+    rdfs:label "Green Tara (绿度母)"@en ;
+    rdfs:comment "Traditional Buddhist deity explicitly named in the caption, framed as the embodiment of fearless compassion and swift wisdom."@en .
+
+cw:Strategy_GreenTara_IG a owl:NamedIndividual, cw:SacredAmplification ;
+    rdfs:label "Radiant and ornate presentation of Green Tara"@en ;
+    rdfs:comment "Analytical interpretation: strong directional golden light, gleaming ornate aureole, jewel-like decoration and dark contrast heighten sacred visual salience. Conventional halo and lotus iconography are also preserved, so DigitalTransposition is a plausible alternative if a stricter source-comparison criterion is required. No claim that a halo was digitally added, that AI was used or that a physical statue was altered."@en .
+
+cw:Pressure_GreenTara_IG a owl:NamedIndividual, cw:SecularPressure ;
+    rdfs:label "Unspecified challenges and aspiration for inner clarity"@en ;
+    rdfs:comment "Caption refers to every challenge and wishes for kindness, an open heart, clear mind and awakening. No particular mundane problem or health/mortality anxiety is stated; parent class retained as a cautious interpretation of the need for inner clarity."@en .
+
+cw:Affect_GreenTara_IG a owl:NamedIndividual, cw:AffectiveOutcome ;
+    rdfs:label "Compassion, inner clarity and peaceful aspiration"@en ;
+    rdfs:comment "Intended affect inferred from explicit wishes for kindness, clarity, awakening and peace for all beings; no observed psychological state or spiritual attainment asserted."@en .
+
+cw:Symbol_GreenTaraDevotionalInvocation a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "In stillness, I bow to Green Tara—the embodiment of fearless compassion and swift wisdom."@en ;
+    cw:hasTextContent "In stillness, I bow to Green Tara—the embodiment of fearless compassion and swift wisdom."^^xsd:string ;
+    rdfs:comment "Opening devotional formula naming and honoring the deity; Mantra is used in the ontology’s broad formulaic sense, not a canonical liturgical mantra."@en .
+
+cw:Symbol_GreenTaraPrayerKindness a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "May every prayer become kindness, every challenge become a lesson, and every step lead closer to awakening."@en ;
+    cw:hasTextContent "May every prayer become kindness, every challenge become a lesson, and every step lead closer to awakening."^^xsd:string ;
+    rdfs:comment "Explicit three-part wish/prayer in caption."@en .
+
+cw:Symbol_GreenTaraPrayerPeace a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "May my heart remain open, my mind remain clear, and my actions bring peace to all beings."@en ;
+    cw:hasTextContent "May my heart remain open, my mind remain clear, and my actions bring peace to all beings."^^xsd:string ;
+    rdfs:comment "Explicit prayer for inner qualities and universal peace."@en .
+
+cw:Symbol_LotusEmoji_GreenTara a owl:NamedIndividual, cw:Emoji ;
+    rdfs:label "🪷" ;
+    rdfs:comment "Lotus emoji before the invocation; echoes visible floral iconography."@en .
+
+cw:Symbol_GreenHeartEmoji_GreenTara a owl:NamedIndividual, cw:Emoji ;
+    rdfs:label "💚" ;
+    rdfs:comment "Green heart after the invocation; affective cue matching the figure’s green appearance."@en .
+
+cw:Symbol_GreenBody_Tara a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Green bodily appearance and serene expression"@en ;
+    rdfs:comment "Green complexion, calm expression and small red forehead mark, visually distinguishing the named figure."@en .
+
+cw:Symbol_GoldenAureole_Tara a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Ornate golden aureole"@en ;
+    rdfs:comment "Circular engraved gold backplate with pointed crest and scrolling motifs surrounding the sacred figure."@en .
+
+cw:Symbol_GoldenLight_Tara a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Directional golden light"@en ;
+    rdfs:comment "Concentrated warm light from above against dark background produces heightened radiance."@en .
+
+cw:Symbol_BlueLotuses_Tara a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Paired blue lotus flowers"@en ;
+    rdfs:comment "Two blue lotus-like blossoms on decorative gold stems flank the figure."@en .
+
+cw:Symbol_JeweledCrown_Tara a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Elaborate jeweled crown"@en ;
+    rdfs:comment "Tall multi-point gold headdress with colored jewel-like decorations."@en .
+
+cw:Symbol_GoldOrnaments_Tara a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Layered ornaments and patterned gold robes"@en ;
+    rdfs:comment "Earrings, necklaces, garlands, armlets, bracelets, anklets and elaborate garments create ornamental sacred splendor."@en .
+
+cw:Symbol_LoweredPalm_Tara a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Lowered open-palm gesture"@en ;
+    rdfs:comment "Figure’s right hand is extended down with open palm, visually consistent with a giving or blessing gesture; exact ritual meaning not independently verified."@en .
+
+cw:Symbol_RaisedHand_Tara a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Raised devotional hand gesture"@en ;
+    rdfs:comment "Figure’s left hand is raised near the chest, with fingers poised in a mudra-like configuration; exact identification not asserted."@en .
+
+cw:Symbol_SeatedPose_Tara a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "One leg folded and one extended"@en ;
+    rdfs:comment "Asymmetrical seated pose with extended foot resting on smaller lotus support; readiness-to-act interpretation possible but not asserted as fact."@en .
+
+cw:Symbol_LotusThrone_Tara a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Tiered golden lotus throne"@en ;
+    rdfs:comment "Layered lotus-petal seat, foot support and carved ornamental pedestal."@en .
+
+cw:Symbol_MusicCredit_Tara a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Displayed music credit and speaker control"@en ;
+    rdfs:comment "Cropped UI displays Evan Call · Time Flows Ev... and a speaker icon. Actual audible content, full title and ritual effect not verified."@en .
+
+
+############################################################
+# Case 10 — Xiaohongshu: family health and longevity prayer
+############################################################
+
+cw:Case_FamilyHealth_XHS a owl:NamedIndividual, cw:CyberRitualCase ;
+    rdfs:label "Prayer for family health, protection and longevity"@en ;
+    cw:circulatesOn cw:Platform_Xiaohongshu ;
+    cw:hasPerformativeAction cw:Posting_FamilyHealth_XHS ;
+    cw:employsSignifier cw:Signifier_FamilyHealth_XHS ;
+    cw:transformedVia cw:Strategy_FamilyHealth_XHS ;
+    cw:triggeredBy cw:Pressure_FamilyHealth_XHS ;
+    cw:resolvesIntoAffect cw:Affect_FamilyHealth_XHS ;
+    rdfs:comment "Observed source: e1a1b8c0bb91e6ddd3b4cd64f730b223.webp. No original URL provided; hasSourceURL intentionally absent rather than invented. First of two images (1/2), second image unavailable. Displayed engagement: 2,920 likes, 337 favorites, 5,295 comments. No date, location or comment contents visible. Family members are beneficiaries, not observed posting subjects."@en ;
+    rdfs:comment "Title: 保佑我的家人身体健康，长命百岁"@zh ;
+    rdfs:comment "Caption: 求求了 保佑我的家人们身体健康 无病无灾 长命百岁 🙏🙏🙏"@zh ;
+    rdfs:comment "Three praying/joined-hands pictographs visible; represented using standard Unicode 🙏, exact platform rendering or skin-tone encoding cannot be verified."@en .
+
+cw:Subject_FamilyHealth_XHS a owl:NamedIndividual, cw:Subject ;
+    rdfs:label "极品圆脸微胖小美女"@zh ;
+    rdfs:comment "Displayed posting account; no inference about the account holder’s personal religious belief or identity."@en .
+
+cw:Posting_FamilyHealth_XHS a owl:NamedIndividual, cw:PostingAction ;
+    rdfs:label "Publishing Prayer for family health, protection and longevity"@en ;
+    cw:performedBy cw:Subject_FamilyHealth_XHS ;
+    rdfs:comment "Observed primary post. Counts of comments or shares do not establish the identity or ritual actions of individual commenters."@en .
+
+cw:Signifier_FamilyHealth_XHS a owl:NamedIndividual, cw:ImageSignifier ;
+    rdfs:label "Chinese seal-and-calligraphy family health blessing image"@en ;
+    cw:remediates cw:Archetype_ChineseHealthBlessingCalligraphy, cw:Archetype_BuddhistSealBlessingMotif ;
+    cw:containsSymbol cw:Symbol_NoIllnessNoDisaster_Family, cw:Symbol_AllAffairsSmooth_Family, cw:Symbol_PeaceAndHealth_Family, cw:Symbol_FamilyHealthTitle, cw:Symbol_FamilyHealthCaption, cw:Symbol_PrayingHands_Family, cw:Symbol_BuddhaSeal_Family, cw:Symbol_WutaiMountainSeal_Family, cw:Symbol_RedSealPatterns_Family, cw:Symbol_BlackCalligraphy_Family, cw:Symbol_ParchmentPalette_Family ;
+    rdfs:comment "Vertical pale yellow/beige parchment-like background with bold black calligraphy in central vertical column 無病無灾 (mixed script as visually read; simplified normalization 无病无灾), right column 諸事順遂 (traditional-style calligraphy), left column 平安健康. Numerous orange-red seal-style blocks, square/rectangular, circular and oval designs of different scales and opacity, including a large partially cropped seal at upper right; some overlap calligraphy. Small orange seated Buddha-like icon in a framed outline at upper left. Small red oval inscription reads 五台山. Fine seal-script inscriptions are not reliably legible; no claim of authentic religious seal or temple origin. Faint watermark at lower right not reliably transcribed."@en .
+
+cw:Archetype_ChineseHealthBlessingCalligraphy a owl:NamedIndividual, cw:TraditionalArchetype ;
+    rdfs:label "Traditional Chinese health and longevity blessing calligraphy"@en ;
+    rdfs:comment "Traditional formulaic cultural blessings for health, protection, smooth affairs and longevity."@en .
+
+cw:Archetype_BuddhistSealBlessingMotif a owl:NamedIndividual, cw:TraditionalArchetype ;
+    rdfs:label "Traditional Buddhist-style devotional seal motif"@en ;
+    rdfs:comment "Recognizable seated Buddha-like icon and 五台山 inscription in a seal-rich devotional aesthetic; specific deity, institution, consecration and actual provenance unknown."@en .
+
+cw:Strategy_FamilyHealth_XHS a owl:NamedIndividual, cw:DigitalTransposition ;
+    rdfs:label "Traditional blessing calligraphy and devotional seals circulated as digital prayer"@en ;
+    rdfs:comment "Inferred from preservation of traditional calligraphy, seal-like graphics and sacred iconography within the digital post. No evidence that specific existing sacred imagery was intensified or hybridized with a secular commodity."@en .
+
+cw:Pressure_FamilyHealth_XHS a owl:NamedIndividual, cw:ExistentialPressure ;
+    rdfs:label "Concern for family health, safety and longevity"@en ;
+    rdfs:comment "Explicit prayer for family health, absence of illness/disaster and long life supports health and mortality-related pressure. No present illness, diagnosis, immediate danger or individual beneficiary beyond family members is established."@en .
+
+cw:Affect_FamilyHealth_XHS a owl:NamedIndividual, cw:AffectiveOutcome ;
+    rdfs:label "Hope and reassurance about family well-being"@en ;
+    rdfs:comment "Intended affect inferred from repeated protective wishes; no actual health outcome or observed emotional state asserted."@en .
+
+cw:Symbol_NoIllnessNoDisaster_Family a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "無病無灾"@zh ;
+    cw:hasTextContent "無病無灾"^^xsd:string ;
+    rdfs:comment "Central calligraphy as visually read; simplified equivalent 无病无灾 explicitly appears in caption. Wish for absence of illness and disaster."@en .
+
+cw:Symbol_AllAffairsSmooth_Family a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "諸事順遂"@zh ;
+    cw:hasTextContent "諸事順遂"^^xsd:string ;
+    rdfs:comment "Right-side vertical calligraphic blessing; traditional-style transcription, simplified 诸事顺遂."@en .
+
+cw:Symbol_PeaceAndHealth_Family a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "平安健康"@zh ;
+    cw:hasTextContent "平安健康"^^xsd:string ;
+    rdfs:comment "Left-side vertical blessing for safety and health; separate occurrence from Case 7."@en .
+
+cw:Symbol_FamilyHealthTitle a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "保佑我的家人身体健康，长命百岁"@zh ;
+    cw:hasTextContent "保佑我的家人身体健康，长命百岁"^^xsd:string ;
+    rdfs:comment "Post title; explicit family health and longevity prayer."@en .
+
+cw:Symbol_FamilyHealthCaption a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "求求了 保佑我的家人们身体健康 无病无灾 长命百岁"@zh ;
+    cw:hasTextContent "求求了 保佑我的家人们身体健康 无病无灾 长命百岁"^^xsd:string ;
+    rdfs:comment "Caption prayer, excluding emoji which are modeled separately; repeated title theme with additional protection formula."@en .
+
+cw:Symbol_PrayingHands_Family a owl:NamedIndividual, cw:Emoji ;
+    rdfs:label "🙏" ;
+    rdfs:comment "Three praying/joined-hands pictographs at end of caption, modeled as one symbol type occurrence with repetition count noted; exact platform glyph encoding unknown."@en .
+
+cw:Symbol_BuddhaSeal_Family a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Small seated Buddha-like seal icon"@en ;
+    rdfs:comment "Orange seated figure in outlined frame at upper left; no exact deity or mudra identified."@en .
+
+cw:Symbol_WutaiMountainSeal_Family a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "五台山 inscription"@en ;
+    rdfs:comment "Small red oval inscription reading 五台山, a visible cultural-religious reference; does not establish temple provenance or physical travel."@en .
+
+cw:Symbol_RedSealPatterns_Family a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Multiple orange-red seal-script motifs"@en ;
+    rdfs:comment "Large cropped upper-right seal and numerous square, rectangular, oval and circular seal-like graphics; unreadable inscriptions not invented."@en .
+
+cw:Symbol_BlackCalligraphy_Family a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Vertical black brush calligraphy"@en ;
+    rdfs:comment "Large central blessing and smaller flanking vertical inscriptions emphasize the protective formulas."@en .
+
+cw:Symbol_ParchmentPalette_Family a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Warm parchment and vermilion aesthetic"@en ;
+    rdfs:comment "Pale warm yellow background and orange-red seal graphics evoke traditional blessing documents; actual medium or age unknown."@en .
+
+
+############################################################
+# Case 11 — Instagram: wish for an end to financial hardship
+############################################################
+
+cw:Case_LastYearBroke_IG a owl:NamedIndividual, cw:CyberRitualCase ;
+    rdfs:label "May this be your last year being broke"@en ;
+    cw:hasSourceURL "https://www.instagram.com/reel/DgifoyQPPin/?fqnt=aTZ4bXY2Z3IwcDFi"^^<http://www.w3.org/2001/XMLSchema#anyURI> ;
+    cw:circulatesOn cw:Platform_Instagram ;
+    cw:hasPerformativeAction cw:Posting_LastYearBroke_IG ;
+    cw:employsSignifier cw:Signifier_LastYearBroke_IG ;
+    cw:transformedVia cw:Strategy_LastYearBroke_IG ;
+    cw:triggeredBy cw:Pressure_LastYearBroke_IG ;
+    cw:resolvesIntoAffect cw:Affect_LastYearBroke_IG ;
+    rdfs:comment "Observed sources: 35b3e1962511217ffa97147ce5be7266.webp and e6c24a9e461a9399890e61776f560402.webp. User confirms these are two frames of the same Instagram Reel; one case and one video signifier, not two posts. Original URL could not be retrieved. Screenshot engagement: 5,148 comments, 19.8K reposts, 330K shares (paper-plane icon); likes count not shown. Three account reaction overlays are visible (two heart icons and one repost icon); no participant identities or comment content transcribed. No post date or location visible; device time 18:47 is not publication time."@en ;
+    rdfs:comment "Visible truncated caption: May this year be the last year ... . Full caption, audio, video duration and unsupplied frames are unknown. The on-screen wish addresses the viewer (your), not necessarily the posting account’s own financial situation."@en .
+
+cw:Subject_LastYearBroke_IG a owl:NamedIndividual, cw:Subject ;
+    rdfs:label "yosef_etana"@en ;
+    rdfs:comment "Displayed posting account. The person appearing in the video is not independently identified as the account holder."@en .
+
+cw:Posting_LastYearBroke_IG a owl:NamedIndividual, cw:PostingAction ;
+    rdfs:label "Publishing a viewer-directed financial blessing"@en ;
+    cw:performedBy cw:Subject_LastYearBroke_IG ;
+    rdfs:comment "The digital posting is the observed performative action. Gestures inside the video are described as visual markers; they are not separately observed platform interactions."@en .
+
+cw:Signifier_LastYearBroke_IG a owl:NamedIndividual, cw:VideoSignifier ;
+    rdfs:label "Two observed frames of a financial blessing Reel"@en ;
+    cw:remediates cw:Archetype_ToastLikeBlessingTemplate ;
+    cw:containsSymbol cw:Symbol_LastYearBeingBroke, cw:Symbol_ToastLikeGlass_Broke, cw:Symbol_RaisedArm_Broke, cw:Symbol_RedFloralGarland_Broke, cw:Symbol_EmphaticTypography_Broke ;
+    rdfs:comment "Low-angle indoor view of a person in a dark cap and dark blue/purple hooded top, wearing a red flower-like garland with green elements. One hand holds a clear straight-sided drinking glass with a dark liquid and pale ice-like shapes; the other arm is extended/raised in both frames at different heights, partly cropped. Motion blur, warm beige ceiling, bright rectangular ceiling lights and diagonal glare are visible. The glass is more clearly visible in the second screenshot. No complete movement sequence or drink type is inferred. White two-line bold text with black outline reads “May this be your last year being BROKE!!!”; uppercase BROKE and three exclamation marks emphasize the blessing. Ordinary clothing, lights and UI reaction overlays are not independently treated as ritual symbols."@en ;
+    rdfs:comment "Candidate toast-like visual reading based on glass, raised arm and blessing; neither an actual toast nor a spoken prayer is verified."@en .
+
+cw:Archetype_ToastLikeBlessingTemplate a owl:NamedIndividual, cw:Archetype ;
+    rdfs:label "Everyday celebratory blessing / toast-like cultural template"@en ;
+    rdfs:comment "Tentative source template inferred from the glass, raised arm and viewer-directed wish. No specific traditional rite, deity, celebrity totem, or commodity used as a wealth object is established. Parent class retained instead of assigning an unsupported subtype."@en .
+
+cw:Strategy_LastYearBroke_IG a owl:NamedIndividual, cw:SymbolicEnchantment ;
+    rdfs:label "Associating a toast-like everyday scene with a financial blessing"@en ;
+    rdfs:comment "Tentative interpretation: a glass-holding, celebratory-looking scene is coupled with a formulaic financial wish and circulated as an encouraging digital signifier. No demonstrated ritual efficacy, actual toast or established sacred source; if a stricter annotation requires evidence of totemization, the strategy could be left unspecified."@en .
+
+cw:Pressure_LastYearBroke_IG a owl:NamedIndividual, cw:MundanePressure ;
+    rdfs:label "Financial insecurity / desire to end being broke"@en ;
+    rdfs:comment "Explicit viewer-directed wording supports a financial hardship theme. This is the pressure addressed by the post, not evidence that the author or any individual viewer is actually impoverished or faces severe existential insecurity."@en .
+
+cw:Affect_LastYearBroke_IG a owl:NamedIndividual, cw:AffectiveOutcome ;
+    rdfs:label "Financial hope and encouragement"@en ;
+    rdfs:comment "Intended reassurance and optimism inferred from the blessing; no observed emotional change or financial improvement is asserted."@en .
+
+cw:Symbol_LastYearBeingBroke a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "May this be your last year being BROKE!!!"@en ;
+    cw:hasTextContent "May this be your last year being BROKE!!!"^^<http://www.w3.org/2001/XMLSchema#string> ;
+    rdfs:comment "Exact visible overlay excluding line break; formulaic second-person blessing."@en .
+
+cw:Symbol_ToastLikeGlass_Broke a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Raised drinking glass / toast-like cue"@en ;
+    rdfs:comment "A clear glass held near the body, especially visible in the second frame; interpreted in combination with the blessing, not proof of alcohol use or a completed toast."@en .
+
+cw:Symbol_RaisedArm_Broke a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Extended / raised arm"@en ;
+    rdfs:comment "Arm positions differ between the two frames; potentially expressive or celebratory. Exact gesture sequence and intent unknown."@en .
+
+cw:Symbol_RedFloralGarland_Broke a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Red floral garland"@en ;
+    rdfs:comment "Red flower-like ornament with green elements around the neck/chest; possible festive cue, no cultural origin or sacred status established."@en .
+
+cw:Symbol_EmphaticTypography_Broke a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Emphatic blessing typography"@en ;
+    rdfs:comment "Large white bold letters outlined in black, BROKE in capitals and three exclamation marks; visually foregrounds wish."@en .
+
+############################################################
+# Case 12 — Xiaohongshu: visa approval and good fortune wish
+############################################################
+
+cw:Case_VisaApproval_XHS a owl:NamedIndividual, cw:CyberRitualCase ;
+    rdfs:label "Wishing for approval of all visa applications"@en ;
+    cw:hasSourceURL "https://xhslink.com/o/4OjItpvvw89"^^<http://www.w3.org/2001/XMLSchema#anyURI> ;
+    cw:circulatesOn cw:Platform_Xiaohongshu ;
+    cw:hasPerformativeAction cw:Posting_VisaApproval_XHS ;
+    cw:employsSignifier cw:Signifier_VisaApproval_XHS ;
+    cw:transformedVia cw:Strategy_VisaApproval_XHS ;
+    cw:triggeredBy cw:Pressure_VisaApproval_XHS ;
+    cw:resolvesIntoAffect cw:Affect_VisaApproval_XHS ;
+    rdfs:comment "Observed source: 3a89c9e64ab3e1455d936661bd7735ae.webp. Original link could not be retrieved. Displayed date: 11/24 (year unknown); location label: Guangdong. Engagement: 26 likes, 9 comments; save icon labelled Save without count. No visible comment text or additional media. Device time 20:48 is not a publication time."@en ;
+    rdfs:comment "Title: 好运降临、一顺百顺！"@zh ;
+    rdfs:comment "Caption: 希望我申请的所有签证都能过！"@zh ;
+    rdfs:comment "Hashtags: #好运连连 #好运自然来 #好运锦鲤 #好运加满100% #心想事成 #所得皆所愿 #一定会有好事发生 #心中所想皆如所愿 #希望一切顺顺利利 #所想皆如愿"@zh ;
+    rdfs:comment "The hashtag 好运锦鲤 (good-luck koi) is a contextual luck-meme reference, not a formulaic wish itself and not evidence that a fish is depicted. No country, visa category, application decision or specific deadline is established."@en .
+
+cw:Subject_VisaApproval_XHS a owl:NamedIndividual, cw:Subject ;
+    rdfs:label "Daily"@en ;
+    rdfs:comment "Displayed posting account; not identified with the depicted person."@en .
+
+cw:Posting_VisaApproval_XHS a owl:NamedIndividual, cw:PostingAction ;
+    rdfs:label "Publishing a good-luck image and visa approval wish"@en ;
+    cw:performedBy cw:Subject_VisaApproval_XHS .
+
+cw:Signifier_VisaApproval_XHS a owl:NamedIndividual, cw:ImageSignifier ;
+    rdfs:label "Golden-radiance good-luck portrait used for visa wishes"@en ;
+    cw:remediates cw:Archetype_GoodLuckPortraitMeme ;
+    cw:containsSymbol cw:Symbol_VisaGoodLuckTitle, cw:Symbol_AllVisasApproved, cw:Symbol_VisaContinuousLuck, cw:Symbol_VisaLuckNaturallyComes, cw:Symbol_VisaLuckFull, cw:Symbol_VisaWishesComeTrue, cw:Symbol_VisaAllObtainedAsWished, cw:Symbol_VisaGoodThingsWillHappen, cw:Symbol_VisaHeartDesiresFulfilled, cw:Symbol_VisaEverythingGoesSmoothly, cw:Symbol_VisaAllThoughtsFulfilled, cw:Symbol_GoldenRadiance_Visa, cw:Symbol_PrayerLikeHandGesture_Visa, cw:Symbol_ClosedEyes_Visa, cw:Symbol_ForeheadDot_Visa ;
+    rdfs:comment "Centered portrait of a woman with eyes closed, long dark wavy hair partly pulled up, red lipstick, a small dark red forehead dot, dangling earrings with round silvery and pink elements, purple garment and white ruffled/lace-like sleeve panels. Hands held together with upright index fingers in a prayer-like pose. Intense yellow central glow with radial rays and orange flame/cloud-like edges behind the figure. No fish is visible. The visible caption and title are below the image; no text is embedded in the portrait itself. Identity, original media source and editing process are unverified."@en .
+
+cw:Archetype_GoodLuckPortraitMeme a owl:NamedIndividual, cw:ModernArchetype ;
+    rdfs:label "Contemporary good-luck portrait / koi-meme figure"@en ;
+    rdfs:comment "Interpretive classification of a contemporary meme-like human portrait functioning as a luck totem, supported by the explicit 好运锦鲤 hashtag and wish context. No specific celebrity, fictional character or preexisting sacred figure is identified; koi is a metaphorical cultural reference here, not a depicted Animal archetype."@en .
+
+cw:Strategy_VisaApproval_XHS a owl:NamedIndividual, cw:SacredHybridization ;
+    rdfs:label "Combining a contemporary good-luck portrait with sacred-like visual cues"@en ;
+    rdfs:comment "Inferred from the apparent secular/pop-media portrait combined with a golden halo-like radial background and prayer-like hand pose. This does not establish a specific deity, religious identity, editing procedure, or worship. SecularIdolDeification could be considered if a pop idol’s identity and quasi-divine role are independently established; SacredAmplification would require an already sacred source."@en .
+
+cw:Pressure_VisaApproval_XHS a owl:NamedIndividual, cw:MundanePressure ;
+    rdfs:label "Uncertainty about approval of multiple visa applications"@en ;
+    rdfs:comment "Explicit caption 希望我申请的所有签证都能过！ supports an administrative/application-related worldly pressure. No evidence of forced displacement, existential crisis or specific visa circumstances."@en .
+
+cw:Affect_VisaApproval_XHS a owl:NamedIndividual, cw:AffectiveOutcome ;
+    rdfs:label "Hopeful reassurance and confidence in favorable visa decisions"@en ;
+    rdfs:comment "Inferred intended affect from the visa wish and repeated positive formulas; no actual visa approval or measured emotional change asserted."@en .
+
+cw:Symbol_VisaGoodLuckTitle a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "好运降临、一顺百顺！"@zh ;
+    cw:hasTextContent "好运降临、一顺百顺！"^^<http://www.w3.org/2001/XMLSchema#string> ;
+    rdfs:comment "Post title; generalized auspicious blessing."@en .
+
+cw:Symbol_AllVisasApproved a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "希望我申请的所有签证都能过！"@zh ;
+    cw:hasTextContent "希望我申请的所有签证都能过！"^^<http://www.w3.org/2001/XMLSchema#string> ;
+    rdfs:comment "Explicit first-person wish in caption."@en .
+
+cw:Symbol_VisaContinuousLuck a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "好运连连"@zh ;
+    cw:hasTextContent "好运连连"^^<http://www.w3.org/2001/XMLSchema#string> ;
+    rdfs:comment "Formulaic hashtag wish."@en .
+
+cw:Symbol_VisaLuckNaturallyComes a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "好运自然来"@zh ;
+    cw:hasTextContent "好运自然来"^^<http://www.w3.org/2001/XMLSchema#string> ;
+    rdfs:comment "Formulaic hashtag wish."@en .
+
+cw:Symbol_VisaLuckFull a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "好运加满100%"@zh ;
+    cw:hasTextContent "好运加满100%"^^<http://www.w3.org/2001/XMLSchema#string> ;
+    rdfs:comment "Formulaic hashtag wish; percentage is rhetorical, not measured."@en .
+
+cw:Symbol_VisaWishesComeTrue a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "心想事成"@zh ;
+    cw:hasTextContent "心想事成"^^<http://www.w3.org/2001/XMLSchema#string> ;
+    rdfs:comment "Formulaic hashtag wish."@en .
+
+cw:Symbol_VisaAllObtainedAsWished a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "所得皆所愿"@zh ;
+    cw:hasTextContent "所得皆所愿"^^<http://www.w3.org/2001/XMLSchema#string> ;
+    rdfs:comment "Formulaic hashtag wish."@en .
+
+cw:Symbol_VisaGoodThingsWillHappen a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "一定会有好事发生"@zh ;
+    cw:hasTextContent "一定会有好事发生"^^<http://www.w3.org/2001/XMLSchema#string> ;
+    rdfs:comment "Formulaic hashtag affirmation."@en .
+
+cw:Symbol_VisaHeartDesiresFulfilled a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "心中所想皆如所愿"@zh ;
+    cw:hasTextContent "心中所想皆如所愿"^^<http://www.w3.org/2001/XMLSchema#string> ;
+    rdfs:comment "Formulaic hashtag wish."@en .
+
+cw:Symbol_VisaEverythingGoesSmoothly a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "希望一切顺顺利利"@zh ;
+    cw:hasTextContent "希望一切顺顺利利"^^<http://www.w3.org/2001/XMLSchema#string> ;
+    rdfs:comment "Formulaic hashtag wish."@en .
+
+cw:Symbol_VisaAllThoughtsFulfilled a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "所想皆如愿"@zh ;
+    cw:hasTextContent "所想皆如愿"^^<http://www.w3.org/2001/XMLSchema#string> ;
+    rdfs:comment "Formulaic hashtag wish; retained separately from the longer phrase."@en .
+
+cw:Symbol_GoldenRadiance_Visa a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Golden halo-like radiant background"@en ;
+    rdfs:comment "Intense yellow glow behind the head and upper body with orange edges and radial rays; sacred-like visual cue, no literal divine aura asserted."@en .
+
+cw:Symbol_PrayerLikeHandGesture_Visa a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Prayer-like joined-hand gesture"@en ;
+    rdfs:comment "Hands held together before the chest/face, fingers interlaced with two index fingers held upright; not simply flat palms, and no specific mudra asserted."@en .
+
+cw:Symbol_ClosedEyes_Visa a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Closed eyes and composed facial expression"@en ;
+    rdfs:comment "Eyes closed and calm-looking face paired with the hand gesture; visible pose, not a claim of actual meditation or mental state."@en .
+
+cw:Symbol_ForeheadDot_Visa a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Small dark red forehead dot"@en ;
+    rdfs:comment "Small dot centrally positioned above eyebrows; potentially reinforces religious-style visual aesthetic, origin and meaning unknown."@en .
+
+
+
+# Cases 13–15: screenshot-based extraction; URLs retained verbatim.
+# Original posts inaccessible; interpretations and uncertainty documented in annotations.
+
+############################################################
+# Case 13 — Xiaohongshu: illness-removal talisman and 2026 health wish
+############################################################
+
+cw:Case_IllnessRemoval_XHS a owl:NamedIndividual, cw:CyberRitualCase ;
+    rdfs:label "2026 health and illness-removal talisman"@en ;
+    cw:hasSourceURL "https://xhslink.com/o/68JIdwher9C"^^xsd:anyURI ;
+    cw:circulatesOn cw:Platform_Xiaohongshu ;
+    cw:hasPerformativeAction cw:Posting_IllnessRemoval_XHS ;
+    cw:employsSignifier cw:Signifier_IllnessRemoval_XHS ;
+    cw:transformedVia cw:Strategy_IllnessRemoval_XHS ;
+    cw:triggeredBy cw:Pressure_IllnessRemoval_XHS ;
+    cw:resolvesIntoAffect cw:Affect_IllnessRemoval_XHS ;
+    rdfs:comment "Observed source: e3a8bf19ba3ce62978ca3ecd50a014d7.webp. Original link inaccessible; screenshot only. Displayed engagement: 18 likes, 2 comments, Save without numerical count. Publication date and location unavailable; 20:48 is device time. Comment content not visible. The tomato emoji belongs to the account name, not the ritual message. Translation button and other interface icons excluded from ritual symbols."@en ;
+    rdfs:comment "Title: 2026健康顺遂"@zh ;
+    rdfs:comment "Visible hashtags: #所愿皆所成 #平安喜乐 #所想皆如愿 #愿所想皆所愿 #愿所求皆所愿所行皆坦途 #愿一切随愿 #愿所愿皆所得 #说破就破健健康康平平安安 #所得皆 [truncated; not instantiated]"@zh .
+
+cw:Subject_IllnessRemoval_XHS a owl:NamedIndividual, cw:Subject ;
+    rdfs:label "爱吃番茄🍅"@zh ;
+    rdfs:comment "Displayed posting account; no inference about personal identity or beliefs."@en .
+
+cw:Posting_IllnessRemoval_XHS a owl:NamedIndividual, cw:PostingAction ;
+    rdfs:label "Posting a health-protection talisman with auspicious wishes"@en ;
+    cw:performedBy cw:Subject_IllnessRemoval_XHS .
+
+cw:Signifier_IllnessRemoval_XHS a owl:NamedIndividual, cw:ImageSignifier ;
+    rdfs:label "Red-on-yellow illness-removal talisman image"@en ;
+    cw:remediates cw:Archetype_IllnessRemovalTalisman, cw:Archetype_ProtectiveDeity_Illness ;
+    cw:containsSymbol cw:Symbol_DispelCalamityIllness_2026, cw:Symbol_BodilyHealth_2026, cw:Symbol_HealthSmooth2026, cw:Symbol_AllWishesAchieved_Illness2026, cw:Symbol_PeaceJoy_Illness2026, cw:Symbol_AllThoughtsAsWished_Illness2026, cw:Symbol_AllThoughtsDesired_Illness2026, cw:Symbol_AllRequestsSmoothPaths_Illness2026, cw:Symbol_EverythingAsWished_Illness2026, cw:Symbol_AllWishesObtained_Illness2026, cw:Symbol_BreakOmenHealthPeace_Illness2026, cw:Symbol_TalismanHeading_Illness2026, cw:Symbol_ProtectiveDeityIconography_Illness2026, cw:Symbol_CircularHalo_Illness2026, cw:Symbol_Sword_Illness2026, cw:Symbol_Ruyi_Illness2026, cw:Symbol_CloudPedestal_Illness2026, cw:Symbol_DecorativeBorder_Illness2026, cw:Symbol_RedYellowTalismanPalette_Illness2026 ;
+    rdfs:comment "Visible portrait-format talisman illustration: red heading 去病符 above haloed, crowned, long-bearded figure, upright sword at viewer left and ruyi-like object at viewer right; flowing robes, cloud base, red text 消灾去病 / 身体康泰, geometric and floral framing on mottled yellow ground. No particular deity identity or medical efficacy asserted."@en .
+
+cw:Archetype_IllnessRemovalTalisman a owl:NamedIndividual, cw:TraditionalArchetype ;
+    rdfs:label "Traditional Chinese illness-removal protective talisman"@en ;
+    rdfs:comment "Source concept grounded in the heading 去病符 and illness-removal blessing; not a claim that the image is an authenticated or ritually consecrated talisman."@en .
+
+cw:Archetype_ProtectiveDeity_Illness a owl:NamedIndividual, cw:TraditionalArchetype ;
+    rdfs:label "Traditional protective deity motif"@en ;
+    rdfs:comment "Traditional robed, crowned, bearded figure holding a sword and a ruyi-like object, with halo and clouds. Specific deity and religious lineage cannot be established from the screenshot."@en .
+
+cw:Strategy_IllnessRemoval_XHS a owl:NamedIndividual, cw:DigitalTransposition ;
+    rdfs:label "Digital reproduction of a traditional protective talisman"@en ;
+    rdfs:comment "Inferred from preservation of talisman form, red-on-yellow calligraphy, protective figure and auspicious iconography. Existing halo is not evidence that sacredness was newly amplified; no original physical object or editing history is verified."@en .
+
+cw:Pressure_IllnessRemoval_XHS a owl:NamedIndividual, cw:ExistentialPressure ;
+    rdfs:label "Concern for health and freedom from illness or calamity"@en ;
+    rdfs:comment "Health-protection theme supported by 去病符, 消灾去病, 身体康泰 and 2026健康顺遂. No present illness, diagnosis, specific beneficiary, or actual danger is established."@en .
+
+cw:Affect_IllnessRemoval_XHS a owl:NamedIndividual, cw:AffectiveOutcome ;
+    rdfs:label "Hope and reassurance about health and safety"@en ;
+    rdfs:comment "Inferred intended emotional reassurance, not measured affect or proof of disease prevention or recovery."@en .
+
+cw:Symbol_DispelCalamityIllness_2026 a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "消灾去病"@zh ;
+    cw:hasTextContent "消灾去病"^^xsd:string ;
+    rdfs:comment "Image lower first line; protective formula."@en .
+
+cw:Symbol_BodilyHealth_2026 a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "身体康泰"@zh ;
+    cw:hasTextContent "身体康泰"^^xsd:string ;
+    rdfs:comment "Image lower second line; health blessing."@en .
+
+cw:Symbol_HealthSmooth2026 a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "2026健康顺遂"@zh ;
+    cw:hasTextContent "2026健康顺遂"^^xsd:string ;
+    rdfs:comment "Visible title; year is part of the wish, not evidence of publication date."@en .
+
+cw:Symbol_AllWishesAchieved_Illness2026 a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "所愿皆所成"@zh ;
+    cw:hasTextContent "所愿皆所成"^^xsd:string ;
+    rdfs:comment "Complete visible hashtag used as a formulaic wish; # omitted from the lexical content."@en .
+
+cw:Symbol_PeaceJoy_Illness2026 a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "平安喜乐"@zh ;
+    cw:hasTextContent "平安喜乐"^^xsd:string ;
+    rdfs:comment "Complete visible hashtag used as a formulaic wish; # omitted from the lexical content."@en .
+
+cw:Symbol_AllThoughtsAsWished_Illness2026 a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "所想皆如愿"@zh ;
+    cw:hasTextContent "所想皆如愿"^^xsd:string ;
+    rdfs:comment "Complete visible hashtag used as a formulaic wish; # omitted from the lexical content."@en .
+
+cw:Symbol_AllThoughtsDesired_Illness2026 a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "愿所想皆所愿"@zh ;
+    cw:hasTextContent "愿所想皆所愿"^^xsd:string ;
+    rdfs:comment "Complete visible hashtag used as a formulaic wish; # omitted from the lexical content."@en .
+
+cw:Symbol_AllRequestsSmoothPaths_Illness2026 a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "愿所求皆所愿所行皆坦途"@zh ;
+    cw:hasTextContent "愿所求皆所愿所行皆坦途"^^xsd:string ;
+    rdfs:comment "Complete visible hashtag used as a formulaic wish; # omitted from the lexical content."@en .
+
+cw:Symbol_EverythingAsWished_Illness2026 a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "愿一切随愿"@zh ;
+    cw:hasTextContent "愿一切随愿"^^xsd:string ;
+    rdfs:comment "Complete visible hashtag used as a formulaic wish; # omitted from the lexical content."@en .
+
+cw:Symbol_AllWishesObtained_Illness2026 a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "愿所愿皆所得"@zh ;
+    cw:hasTextContent "愿所愿皆所得"^^xsd:string ;
+    rdfs:comment "Complete visible hashtag used as a formulaic wish; # omitted from the lexical content."@en .
+
+cw:Symbol_BreakOmenHealthPeace_Illness2026 a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "说破就破健健康康平平安安"@zh ;
+    cw:hasTextContent "说破就破健健康康平平安安"^^xsd:string ;
+    rdfs:comment "Complete visible hashtag used as a formulaic wish; # omitted from the lexical content."@en .
+
+cw:Symbol_TalismanHeading_Illness2026 a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Red talisman heading"@en ;
+    rdfs:comment "Large red calligraphic heading 去病符 at top; identifies the protective object rather than a separate verbal wish."@en .
+
+cw:Symbol_ProtectiveDeityIconography_Illness2026 a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Crowned and robed protective figure"@en ;
+    rdfs:comment "Centered front-facing standing figure with elaborate crown, long beard and moustache, layered flowing robes, belt, patterned hanging panel and shoes. Identity not established."@en .
+
+cw:Symbol_CircularHalo_Illness2026 a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Circular halo"@en ;
+    rdfs:comment "Thin red circular outline behind head; visual sacred cue."@en .
+
+cw:Symbol_Sword_Illness2026 a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Upright sword"@en ;
+    rdfs:comment "Long straight pointed blade in figure’s right hand (viewer’s left); protective iconographic motif, not an actual weapon in use."@en .
+
+cw:Symbol_Ruyi_Illness2026 a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Ruyi-like auspicious object"@en ;
+    rdfs:comment "Curved stem with cloud-like lobes in figure’s left hand (viewer’s right); ruyi-like appearance, exact identification tentative."@en .
+
+cw:Symbol_CloudPedestal_Illness2026 a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Auspicious cloud pedestal"@en ;
+    rdfs:comment "Swirling stylized clouds beneath feet and curling wisps around figure."@en .
+
+cw:Symbol_DecorativeBorder_Illness2026 a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Geometric and floral decorative frame"@en ;
+    rdfs:comment "Red double rectangular border with repeating angular meander/key-like patterns and symmetrical floral/cloud scrolls."@en .
+
+cw:Symbol_RedYellowTalismanPalette_Illness2026 a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Red ink on yellow textured ground"@en ;
+    rdfs:comment "Warm yellow mottled paper-like surface and monochromatic red line drawing and calligraphy; traditional talisman aesthetic, physical medium unverified."@en .
+
+
+############################################################
+# Case 14 — Instagram: lucky black cat and December fortune
+############################################################
+
+cw:Case_LuckyBlackCat_IG a owl:NamedIndividual, cw:CyberRitualCase ;
+    rdfs:label "Lucky black cat monthly fortune blessing"@en ;
+    cw:hasSourceURL "https://www.instagram.com/p/DgbK4uQNF8g/?fqnt=MTdjZ3VrdGt6MWJwdw=="^^xsd:anyURI ;
+    cw:circulatesOn cw:Platform_Instagram ;
+    cw:hasPerformativeAction cw:Posting_LuckyBlackCat_IG ;
+    cw:employsSignifier cw:Signifier_LuckyBlackCat_IG ;
+    cw:transformedVia cw:Strategy_LuckyBlackCat_IG ;
+    cw:triggeredBy cw:Pressure_LuckyBlackCat_IG ;
+    cw:resolvesIntoAffect cw:Affect_LuckyBlackCat_IG ;
+    rdfs:comment "Observed source: 4071cf28b38b49514041949c6847e7ae.webp. Original link inaccessible; screenshot only. 90 comments, 201 reposts, Likes label with no count, share count unavailable. Caption visible: Happy December! 🐈‍⬛🍀 ... (truncated). December is a caption reference, not a verified publication date. Device time 22:59 is not posting time. No comments or audio content available."@en .
+
+cw:Subject_LuckyBlackCat_IG a owl:NamedIndividual, cw:Subject ;
+    rdfs:label "fromferaltofluffy"@en ;
+    rdfs:comment "Displayed posting account; no inference about personal identity or beliefs."@en .
+
+cw:Posting_LuckyBlackCat_IG a owl:NamedIndividual, cw:PostingAction ;
+    rdfs:label "Posting a magical black-cat good-luck blessing"@en ;
+    cw:performedBy cw:Subject_LuckyBlackCat_IG .
+
+cw:Signifier_LuckyBlackCat_IG a owl:NamedIndividual, cw:RemediatedSignifier ;
+    rdfs:label "Magical black cat, winter landscape and wealth collage"@en ;
+    cw:remediates cw:Archetype_LuckyBlackCat, cw:Archetype_CashCoins_BlackCat ;
+    cw:containsSymbol cw:Symbol_LuckyBlackCatMonthlyBlessing, cw:Symbol_FourLeafClover_BlackCat, cw:Symbol_BlackCatEmoji_December, cw:Symbol_Tiara_BlackCat, cw:Symbol_SnowflakeWand_BlackCat, cw:Symbol_MagicalSparkles_BlackCat, cw:Symbol_WinterForest_BlackCat, cw:Symbol_BanknoteBundles_BlackCat, cw:Symbol_GoldCoins_BlackCat, cw:Symbol_CatWandPose_BlackCat ;
+    rdfs:comment "Single visible frame contains a two-line black bold text banner on white, black cat with yellow eyes and a white fur patch at right, blue-silver tiara and cyan snowflake wand, purple-blue snow-covered trees, pink/white glowing dots and starbursts, bundled banknotes and gold-colored coins at lower left. Watermark @fromferaltofluffy. Instagram audio credit partially visible as “stial Aeon Project · Sparkl…”; leading/trailing text incomplete and actual audio not heard. Visible collage could be static or part of audiovisual media, so primary modality is not fixed. No AI label visible."@en .
+
+cw:Archetype_LuckyBlackCat a owl:NamedIndividual, cw:Animal ;
+    rdfs:label "Black cat as a lucky animal totem"@en ;
+    rdfs:comment "Black cat explicitly called lucky in overlay; no actual supernatural property or specific pet identity asserted."@en .
+
+cw:Archetype_CashCoins_BlackCat a owl:NamedIndividual, cw:SecularCommodity ;
+    rdfs:label "Cash and gold-colored coins"@en ;
+    rdfs:comment "Bundles of banknotes and stacks of gold-colored coins visibly depict financial abundance; authenticity and monetary value unknown."@en .
+
+cw:Strategy_LuckyBlackCat_IG a owl:NamedIndividual, cw:SymbolicEnchantment ;
+    rdfs:label "Transforming a black cat into a magical good-luck totem"@en ;
+    rdfs:comment "Explicitly encountering the cat is framed as bringing luck this month. Fantasy tiara, snowflake wand, sparkles and money reinforce its imagined efficacy. Fairy-tale magic does not necessarily establish religious sacred iconography or deity worship; SacredHybridization is not required."@en .
+
+cw:Pressure_LuckyBlackCat_IG a owl:NamedIndividual, cw:SecularPressure ;
+    rdfs:label "General desire for monthly good fortune, including possible financial abundance"@en ;
+    rdfs:comment "The post explicitly promises general luck; depicted cash and coins suggest a financial aspect, but no particular financial difficulty, life domain or depth of anxiety is stated."@en .
+
+cw:Affect_LuckyBlackCat_IG a owl:NamedIndividual, cw:AffectiveOutcome ;
+    rdfs:label "Playful optimism and anticipation of good fortune"@en ;
+    rdfs:comment "Intended affect inferred from upbeat blessing, cute animal and magical wealth imagery; no actual luck or emotional change established."@en .
+
+cw:Symbol_LuckyBlackCatMonthlyBlessing a owl:NamedIndividual, cw:Mantra ;
+    rdfs:label "You have encountered a lucky black cat! Good luck is coming to you this month!"@en ;
+    cw:hasTextContent "You have encountered a lucky black cat! Good luck is coming to you this month!"^^xsd:string ;
+    rdfs:comment "Complete two-line image blessing; second-person formula frames encountering the cat as bringing luck. Clover encoded separately."@en .
+
+cw:Symbol_FourLeafClover_BlackCat a owl:NamedIndividual, cw:Emoji ;
+    rdfs:label "🍀"@en ;
+    rdfs:comment "Four-leaf clover at end of image text and again in caption; conventional good-luck cue; one symbol type instance with two observed occurrences."@en .
+
+cw:Symbol_BlackCatEmoji_December a owl:NamedIndividual, cw:Emoji ;
+    rdfs:label "🐈‍⬛"@en ;
+    rdfs:comment "Black cat emoji visible in caption; echoes depicted cat."@en .
+
+cw:Symbol_Tiara_BlackCat a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Blue-silver fantasy tiara"@en ;
+    rdfs:comment "Small pale blue/silver crown with gem-like decorations added above the cat’s forehead."@en .
+
+cw:Symbol_SnowflakeWand_BlackCat a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Glowing blue snowflake wand"@en ;
+    rdfs:comment "Large geometric snowflake-shaped wand placed against outstretched paw; cyan shaft and luminous tip evoke fantasy magic."@en .
+
+cw:Symbol_MagicalSparkles_BlackCat a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Multicolored magical sparkle effects"@en ;
+    rdfs:comment "White starbursts, pink and gold luminous dots, circular bokeh and small blue snowflakes near paw."@en .
+
+cw:Symbol_WinterForest_BlackCat a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Purple-blue snowy forest"@en ;
+    rdfs:comment "Snow-covered evergreen branches in lavender/blue setting, matching December caption; contextual seasonal atmosphere."@en .
+
+cw:Symbol_BanknoteBundles_BlackCat a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Bundled banknotes"@en ;
+    rdfs:comment "Multiple stacked rectangular paper currency bundles with bands at lower left; wealth motif, denominations not established."@en .
+
+cw:Symbol_GoldCoins_BlackCat a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Stacks of gold-colored coins"@en ;
+    rdfs:comment "Several overlapping stacks and loose coins with bright glints at lower left; financial abundance symbol, material unknown."@en .
+
+cw:Symbol_CatWandPose_BlackCat a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Anthropomorphic wand-bearing pose"@en ;
+    rdfs:comment "Black cat with yellow eyes, visible white fur patch, one bent forepaw and one extended toward wand; compositing frames it as a magical agent."@en .
+
+
+############################################################
+# Case 15 — TikTok: self-centered life manifestation photo
+############################################################
+
+cw:Case_SelfManifestation_TikTok a owl:NamedIndividual, cw:CyberRitualCase ;
+    rdfs:label "Self-centered life manifestation photo"@en ;
+    cw:hasSourceURL "https://vm.tiktok.com/ZGd4QtpoH/"^^xsd:anyURI ;
+    cw:circulatesOn cw:Platform_TikTok ;
+    cw:hasPerformativeAction cw:Posting_SelfManifestation_TikTok ;
+    cw:employsSignifier cw:Signifier_SelfManifestation_TikTok ;
+    cw:transformedVia cw:Strategy_SelfManifestation_TikTok ;
+    cw:triggeredBy cw:Pressure_LifeGoals_TikTok, cw:Pressure_InnerStability_TikTok ;
+    cw:resolvesIntoAffect cw:Affect_SelfManifestation_TikTok ;
+    rdfs:comment "Observed source: 280f843841c4226beba40f6febff07f6.webp. Original link inaccessible; screenshot only. TikTok Photo badge; displayed date 8-31 (year unknown), 81.5K likes, 113 comments, 14.7K saves, 4,668 shares. Display name appears as a stylized M; exact Unicode styling/handle unverified. Visible caption: manifesting 🙏🙏 #fyp #life #manife ... (truncated). “manifesting private life” appears in the platform search bar, not as author text. No specific mantra is asserted: the caption and isolated goal keywords express a theme, not a complete formulaic wish. Profile and UI symbols excluded. No comment contents or audio available."@en .
+
+cw:Platform_TikTok a owl:NamedIndividual, cw:Platform ;
+    rdfs:label "TikTok"@en .
+
+cw:Subject_SelfManifestation_TikTok a owl:NamedIndividual, cw:Subject ;
+    rdfs:label "𝓜"@en ;
+    rdfs:comment "Displayed posting account; no inference about personal identity or beliefs."@en .
+
+cw:Posting_SelfManifestation_TikTok a owl:NamedIndividual, cw:PostingAction ;
+    rdfs:label "Posting a photo visualizing personal life goals"@en ;
+    cw:performedBy cw:Subject_SelfManifestation_TikTok .
+
+cw:Signifier_SelfManifestation_TikTok a owl:NamedIndividual, cw:ImageSignifier ;
+    rdfs:label "Self-centered manifestation photo with goal keywords"@en ;
+    cw:remediates cw:Archetype_SelfManifestationTemplate ;
+    cw:containsSymbol cw:Symbol_FoldedHands_SelfManifestation, cw:Symbol_JoinedPalms_SelfManifestation, cw:Symbol_BlueWhiteHandGlow_SelfManifestation, cw:Symbol_CenteredMe_SelfManifestation, cw:Symbol_AspirationWordLayout_SelfManifestation, cw:Symbol_FloorPose_SelfManifestation ;
+    rdfs:comment "Photo shows long dark-haired figure wearing black sleeveless cutout-style clothing with trailing black fabric, seated low on carpet with one bare leg extending left; face inclined toward joined hands, blue-white luminous area between palms. Brown/gold floor-length curtains in background with bright vertical daylight gap and light under curtain; round wooden table at right with a small dark object. White overlaid words: confidence, travelling, mental stability, self growth, success, me, small circle, manifestation, money. Central “me” and surrounding words form the aspirational composition. No evidence that figure is the uploader. Photo badge establishes image modality; number of images unknown."@en .
+
+cw:Archetype_SelfManifestationTemplate a owl:NamedIndividual, cw:ModernArchetype ;
+    rdfs:label "Contemporary self-centered manifestation meme template"@en ;
+    rdfs:comment "Contemporary visual self-manifestation template: figure positioned as “me” at center, surrounded by aspirations. Classification refers to the meme-like cultural template, not an identification of the person, uploader, celebrity or deity."@en .
+
+cw:Strategy_SelfManifestation_TikTok a owl:NamedIndividual, cw:SacredHybridization ;
+    rdfs:label "Combining self-manifestation imagery with prayer-like gesture and radiant effect"@en ;
+    rdfs:comment "Tentative interpretation: an ordinary contemporary human/lifestyle image is blended with joined palms and a vivid light at the hands, suggesting sacred-like ritual visual forms. SymbolicEnchantment is an alternative if interpreted as nonreligious fantasy-style visualization; no specific religion or actual supernatural power established."@en .
+
+cw:Pressure_LifeGoals_TikTok a owl:NamedIndividual, cw:MundanePressure ;
+    rdfs:label "Desire for money, success, travel and a small social circle"@en ;
+    rdfs:comment "Inferred worldly aspirations from money, success, travelling, small circle and self growth. They do not prove financial hardship, social isolation or an unmet need."@en .
+
+cw:Pressure_InnerStability_TikTok a owl:NamedIndividual, cw:SecularPressure ;
+    rdfs:label "Desire for confidence, mental stability and self growth"@en ;
+    rdfs:comment "The image explicitly names confidence, mental stability and self growth. These are desired states, not evidence of a clinical condition or profound emotional instability; no ExistentialPressure subtype assigned."@en .
+
+cw:Affect_SelfManifestation_TikTok a owl:NamedIndividual, cw:AffectiveOutcome ;
+    rdfs:label "Aspirational confidence, inner stability and perceived agency"@en ;
+    rdfs:comment "Inferred intended affect from centered self representation, desired-life keywords and manifesting caption; not observed emotional resolution or achievement."@en .
+
+cw:Symbol_FoldedHands_SelfManifestation a owl:NamedIndividual, cw:Emoji ;
+    rdfs:label "🙏"@en ;
+    rdfs:comment "Two consecutive folded-hands emojis in visible caption “manifesting 🙏🙏”; one symbol instance representing the repeated emoji."@en .
+
+cw:Symbol_JoinedPalms_SelfManifestation a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Joined palms in front of torso"@en ;
+    rdfs:comment "Figure’s palms held together near chest with fingers upward, prayer-like pose; no specific mudra asserted."@en .
+
+cw:Symbol_BlueWhiteHandGlow_SelfManifestation a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Blue-white luminous effect at joined hands"@en ;
+    rdfs:comment "Bright blue/cyan/white glow with a small pinkish edge between palms; apparent visual effect, source unknown."@en .
+
+cw:Symbol_CenteredMe_SelfManifestation a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Central “me” self-reference"@en ;
+    rdfs:comment "Large white “me” placed directly below joined palms at center; visual layout makes the self the focal point."@en .
+
+cw:Symbol_AspirationWordLayout_SelfManifestation a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Surrounding life-goal word layout"@en ;
+    rdfs:comment "White sans-serif text surrounding figure: confidence (top), travelling (upper right), mental stability (upper left), self growth (right), success (left), small circle (lower right), manifestation (lower left), money (bottom). These isolated keywords are preserved as a visually arranged ritual marker, not eight independent mantras."@en .
+
+cw:Symbol_FloorPose_SelfManifestation a owl:NamedIndividual, cw:VisualOrAuditoryMarker ;
+    rdfs:label "Grounded posed figure"@en ;
+    rdfs:comment "Figure seated/kneeling low on the carpet with one bare leg extending left, head inclined toward hands and long dark hair; prayer-like staging, no specific yoga or meditative practice asserted."@en .
+
